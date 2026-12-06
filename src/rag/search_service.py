@@ -40,8 +40,15 @@ class QueryRequest(BaseModel):
 @app.post("/search")
 async def search_context(request: QueryRequest):
     try:
-        docs = vector_store.similarity_search(request.text, k=request.k)
-        return [{"content": doc.page_content, "metadata": doc.metadata} for doc in docs]
+        docs_with_scores = vector_store.similarity_search_with_score(request.text, k=request.k)
+        return [
+            {
+                "content": doc.page_content,
+                "metadata": doc.metadata,
+                "score": score,
+            }
+            for doc, score in docs_with_scores
+        ]
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 

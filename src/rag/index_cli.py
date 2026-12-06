@@ -3,8 +3,9 @@ import sys
 import json
 from langchain_chroma import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
-from langchain_community.document_loaders import TextLoader
 from langchain_text_splitters import RecursiveCharacterTextSplitter
+
+from document_parser import load_documents
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(SCRIPT_DIR, "config.json")
@@ -51,11 +52,17 @@ def main():
     all_files_in_dir = os.listdir(docs_dir)
     print(f"[LOG] Список ВСЕХ файлов, обнаруженных в папке документов: {all_files_in_dir}")
     
-    files = [f for f in all_files_in_dir if f.endswith('.txt')]
-    print(f"[LOG] Найдено файлов с расширением .txt: {len(files)} -> {files}")
+    supported_extensions = {".txt", ".pdf", ".html", ".htm", ".xml"}
+    files = [
+        os.path.relpath(os.path.join(root, name), docs_dir)
+        for root, _, names in os.walk(docs_dir)
+        for name in names
+        if os.path.splitext(name)[1].lower() in supported_extensions
+    ]
+    print(f"[LOG] Найдено поддерживаемых файлов: {len(files)} -> {files}")
 
     if not files:
-        print(f"❌ [ERROR] Нечего индексировать. В папке {docs_dir} нет .txt файлов.")
+        print(f"❌ [ERROR] Нечего индексировать. В папке {docs_dir} нет поддерживаемых файлов.")
         sys.exit(0)
 
     # 6. Если файлы есть, пошла стандартная логика
@@ -81,17 +88,16 @@ def main():
         chunk_overlap=cfg["indexer"]["chunk_overlap"]
     )
 
-    for file_name in files:
-        file_path = os.path.join(docs_dir, file_name)
-        print(f"   [Обработка] Читаю файл: {file_path}")
-        try:
-            loader = TextLoader(file_path, encoding="utf-8")
-            chunks = text_splitter.split_documents(loader.load())
-            
+    try:
+        parsed_documents = load_documents(docs_dir)
+        print(f"[LOG] Извлечено документов/секций до chunking: {len(parsed_documents)}")
+        chunks = text_splitter.split_documents(parsed_documents)
+        print(f"[LOG] Подготовлено чанков после chunking: {len(chunks)}")
+        if chunks:
             vector_store.add_documents(chunks)
-            print(f"   [Успешно] Файл {file_name} обработан. Добавлено чанков: {len(chunks)}")
-        except Exception as e:
-            print(f"   ❌ [ERROR] Ошибка при обработке {file_name}: {e}")
+            print(f"   [Успешно] Добавлено чанков в ChromaDB: {len(chunks)}")
+    except Exception as e:
+        print(f"   ❌ [ERROR] Ошибка при обработке документов: {e}")
 
     print("=== ✅ ИНДЕКСАЦИЯ ПОЛНОСТЬЮ ЗАВЕРШЕНА ===")
 
