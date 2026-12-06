@@ -1,0 +1,117 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="ru">
+  <siteinfo>
+    <sitename>Википедия</sitename>
+    <dbname>ruwiki</dbname>
+    <base>https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Медиа</namespace>
+      <namespace key="-1" case="first-letter">Служебная</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Обсуждение</namespace>
+      <namespace key="2" case="first-letter">Участник</namespace>
+      <namespace key="3" case="first-letter">Обсуждение участника</namespace>
+      <namespace key="4" case="first-letter">Википедия</namespace>
+      <namespace key="5" case="first-letter">Обсуждение Википедии</namespace>
+      <namespace key="6" case="first-letter">Файл</namespace>
+      <namespace key="7" case="first-letter">Обсуждение файла</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Обсуждение MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Шаблон</namespace>
+      <namespace key="11" case="first-letter">Обсуждение шаблона</namespace>
+      <namespace key="12" case="first-letter">Справка</namespace>
+      <namespace key="13" case="first-letter">Обсуждение справки</namespace>
+      <namespace key="14" case="first-letter">Категория</namespace>
+      <namespace key="15" case="first-letter">Обсуждение категории</namespace>
+      <namespace key="100" case="first-letter">Портал</namespace>
+      <namespace key="101" case="first-letter">Обсуждение портала</namespace>
+      <namespace key="102" case="first-letter">Инкубатор</namespace>
+      <namespace key="103" case="first-letter">Обсуждение Инкубатора</namespace>
+      <namespace key="104" case="first-letter">Проект</namespace>
+      <namespace key="105" case="first-letter">Обсуждение проекта</namespace>
+      <namespace key="106" case="first-letter">Арбитраж</namespace>
+      <namespace key="107" case="first-letter">Обсуждение арбитража</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Модуль</namespace>
+      <namespace key="829" case="first-letter">Обсуждение модуля</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+    </namespaces>
+  </siteinfo>
+    <page>
+    <title>Бивона-Бернарди, Антонино</title>
+    <ns>0</ns>
+    <id>3698280</id>
+    <revision>
+      <id>153036181</id>
+      <parentid>147578785</parentid>
+      <timestamp>2026-05-08T10:53:42Z</timestamp>
+      <contributor>
+        <username>Head of darkness</username>
+        <id>692672</id>
+      </contributor>
+      <minor />
+      <comment>оформление</comment>
+      <origin>153036181</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4311" sha1="jqows1vvuud6y344lales7n6cc5e15v" xml:space="preserve">{{однофамильцы|Бернарди}}
+{{Учёный
+| Имя = Антонино Бивона-Бернарди
+| Оригинал имени = {{lang-it|Antonino Bivona-Bernardi}}
+| Изображение = Bivona Bernardi.png
+| Ширина =
+| Описание изображения =
+
+| Место смерти =
+| Научная сфера = [[ботаника]], [[микология]]
+| Награды и премии =
+}}
+{{Систематик
+| Ширина       =
+| Ботаник      = Biv.
+| IPNI         = 16173-1
+| List IPNI    = +
+| Прим_ботаник = Иногда используется сокращение «'''Biv.-Bern.'''».
+| Зоолог       = Bivona
+| wikispecies  = Antonius de Bivona-Bernardi
+}}
+
+'''Антонино Бивона-Бернарди''' ({{lang-it|Antonino Bivona-Bernardi}}; [[1778]]—[[1837]]) — [[Италия|итальянский]] {{ботаник|Италии|XIX века}}, {{зоолог|Италии|XIX века}} и {{миколог|Италии|XIX века}}.
+
+== Биография ==
+Антонино Бернарди родился [[24 октября]] [[1778 год]]а в городе [[Мессина]] на острове [[Сицилия]] в семье Андреа Бернарди и Маддалены Кьоччолы. Родители Бернарди умерли вскоре после рождения сына, и он был усыновлён бароном Антонино Бивоной.
+
+Учился биологии у профессора [[Тинео, Джузеппе|Дж. Тинео]] в Ботаническом саду Палермо. Некоторое время Антонино жил в [[Неаполь|Неаполе]], где познакомился с ботаниками [[Теноре, Микеле|М. Теноре]] и [[Петанья, Винченцо|В. Петаньей]]. Затем он переехал в [[Павия|Павию]], в [[Университет Павии|Университете Павии]] посещал лекции физика и изобретателя [[Вольта, Алессандро|Алессандро Вольты]]. В 1806 году он вернулся на Сицилию и привёз с собой некоторые изобретения Вольты, ранее не использовавшиеся на острове.э
+
+Был женат на Катерине Пеллегрино. Изучал флору Сицилии, издал несколько публикаций, взяв за основу работы Дж. Тинео и [[Бокконе, Паоло|П. Бокконе]].
+
+В 1807 году он некоторое время жил в [[Катания|Катании]], затем вернулся в [[Палермо]]. В 1820 году Бивона-Бернарди был назначен инспектором лесов и водоёмов Сицилии. В пещере Маредольче Антонино обнаружил останки неопознанных млекопитающих времён [[Верхний палеолит|верхнего палеолита]]. Во время эпидемии [[Холера|холеры]] [[1837 год]]а Бивона с семьёй переехал в город [[Поррацци]].
+
+[[7 июля]] 1837 года Антонино Бивона скончался.
+
+== Некоторые научные работы ==
+* ''Sicularum plantarum centuria prima'', 1806
+* ''Sicularum plantarum centuria segunda'', 1807
+* ''Monografia delle Tolpidi'', 1809
+* ''Stirpium rariorum minusque cognitarum in Sicilia sponte provenientium descriptiones nonnullis iconibus auctae'', 1813—1819
+* ''Scinana algarum marinarum novum genus'', 1822
+
+== Роды организмов, названные в честь А. Бивоны-Бернарди ==
+* {{bt-latrus|Bivonaea|aut=[[DC.]], 1821, [[nom. cons.]]}}
+* {{bt|Bivonella|([[Sacc.]]) Sacc., 1891}} {{bt-latrus|s=3|[[Thyridium]]|aut=[[Nitschke]], 1867}}
+
+== Примечания ==
+{{примечания}}
+
+== Литература ==
+* ''Brancato, F.'' Bivona Bernardi, Antonio // Dizionario Biografico degli Italiani. — 1968. — Vol. 10.
+
+{{Внешние ссылки}}
+{{biologist-stub}}</text>
+      <sha1>jqows1vvuud6y344lales7n6cc5e15v</sha1>
+    </revision>
+  </page>
+</mediawiki>

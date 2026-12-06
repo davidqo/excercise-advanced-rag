@@ -1,0 +1,130 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="ru">
+  <siteinfo>
+    <sitename>Википедия</sitename>
+    <dbname>ruwiki</dbname>
+    <base>https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Медиа</namespace>
+      <namespace key="-1" case="first-letter">Служебная</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Обсуждение</namespace>
+      <namespace key="2" case="first-letter">Участник</namespace>
+      <namespace key="3" case="first-letter">Обсуждение участника</namespace>
+      <namespace key="4" case="first-letter">Википедия</namespace>
+      <namespace key="5" case="first-letter">Обсуждение Википедии</namespace>
+      <namespace key="6" case="first-letter">Файл</namespace>
+      <namespace key="7" case="first-letter">Обсуждение файла</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Обсуждение MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Шаблон</namespace>
+      <namespace key="11" case="first-letter">Обсуждение шаблона</namespace>
+      <namespace key="12" case="first-letter">Справка</namespace>
+      <namespace key="13" case="first-letter">Обсуждение справки</namespace>
+      <namespace key="14" case="first-letter">Категория</namespace>
+      <namespace key="15" case="first-letter">Обсуждение категории</namespace>
+      <namespace key="100" case="first-letter">Портал</namespace>
+      <namespace key="101" case="first-letter">Обсуждение портала</namespace>
+      <namespace key="102" case="first-letter">Инкубатор</namespace>
+      <namespace key="103" case="first-letter">Обсуждение Инкубатора</namespace>
+      <namespace key="104" case="first-letter">Проект</namespace>
+      <namespace key="105" case="first-letter">Обсуждение проекта</namespace>
+      <namespace key="106" case="first-letter">Арбитраж</namespace>
+      <namespace key="107" case="first-letter">Обсуждение арбитража</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Модуль</namespace>
+      <namespace key="829" case="first-letter">Обсуждение модуля</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+    </namespaces>
+  </siteinfo>
+    <page>
+    <title>Миллосевич, Элиа</title>
+    <ns>0</ns>
+    <id>3698288</id>
+    <revision>
+      <id>155143783</id>
+      <parentid>149934380</parentid>
+      <timestamp>2026-09-17T22:34:14Z</timestamp>
+      <contributor>
+        <username>Alex NB OT</username>
+        <id>2477142</id>
+      </contributor>
+      <minor />
+      <comment>[[Служебная:Постоянная ссылка/155124788#Проставить шаблон «внешние ссылки»|Википедия:Запросы к ботоводам § Проставить шаблон «внешние ссылки»]]</comment>
+      <origin>155143783</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="6827" sha1="4bi1qiial0qb1ayvm2x4g4ql4jl5hj0" xml:space="preserve">{{Учёный
+| Имя                  = Элиа Миллосевич
+| Оригинал имени       = {{lang-it|Elia Millosevich}}
+| Изображение          = 
+| Ширина               = 
+| Описание изображения = 
+| Дата рождения        = 9.09.1848
+| Место рождения       = [[Венеция]], область [[Венеция (область)|Венеция]]
+| Дата смерти          = 5.12.1919
+| Место смерти         = [[Рим]], область [[Лацио]]
+| Гражданство          = Италия
+| Научная сфера        = [[Астрономия]]
+| Место работы         = [[Обсерватория Римского колледжа]]
+| Альма-матер          = 
+| Научный руководитель = 
+| Знаменитые ученики   = 
+| Известен как         = 
+| Награды и премии     = 
+| Сайт                 = 
+}}
+&lt;div style=&quot;float:right; clear:right; height: 110px; width: 280px; overflow: auto; background-color: #FFFAF2; font-size: 100%; margin: 12px&quot;&gt;
+{| class=&quot;wikitable collapsible&quot; align=&quot;right&quot; style=&quot;margin: 1em; margin-top: 0;&quot;
+! colspan=&quot;2&quot; style=&quot;white-space: nowrap;&quot; | Открытые [[астероид]]ы: 2
+|-
+| [[(303) Жозефина]] || [[12 февраля]] [[1891]]
+|-
+| [[(306) Юнитас]] || [[1 марта]] [[1891]]
+|}
+&lt;/div&gt;
+'''Эли́а Филиппо Франческо Джузеппе Мариа Милло́севич''' ({{lang-it|Elia Filippo Francesco Giuseppe Maria Millosevich}}, {{Дата рождения|5|09|1848}} — {{Дата смерти|5|12|1919}}) — итальянский [[астроном]] и первооткрыватель астероидов, который работал в [[Обсерватория Римского колледжа|обсерватории Римского колледжа]] и специализировался на наблюдении и расчёте орбит комет и астероидов. В течение двух месяцев 1891 года им было обнаружено 2 астероида: [[(303) Жозефина]] и [[(306) Юнитас]]&lt;ref&gt;{{cite web
+ |title       = Minor Planet Discoverers
+ |url         = http://www.minorplanetcenter.org/iau/lists/MPDiscsNum.html
+ |publisher   = [[Центр малых планет]]
+ |access-date  = 2011-01-01
+ |archive-url  = https://www.webcitation.org/669dKVNYj?url=http://www.minorplanetcenter.net/iau/lists/MPDiscsNum.html
+ |archive-date = 2012-03-14
+}}&lt;/ref&gt;. Совместно с другим итальянским астрономом [[Черулли, Винченцо|Винченцо Черулли]] он составил звёздный каталог, включающий 1291 звезду.
+
+После окончания школы в 1866 году из-за проблем в семье вынужден был приостановить своё обучение и устроиться на работу в почтовое отделение. Потом поступил в [[Падуанский университет]], где занимался изучением астрономии. В 1872 году он получил место профессора астрономии в морском институте Венеции, который занимал в течение семи лет, проводя свои наблюдения в небольшой пристройке рядом с институтом. В 1879 году директор обсерватории Римского колледжа Пьетро Таккини ({{lang-it|Pietro Tacchini}}) предложил ему должность заместителя директора Центрального Управления метеорологии, в 1891 году он перешёл на должность заместителя директора уже самой обсерватории, а с 1902 года после отставки Пьетро Таккини, стал занимать его пост вплоть до своей смерти в 1919 году. С 1910 года был советником при президенте Итальянского общества спектроскопистов.
+
+Его первые научные работы о [[Прохождение Венеры по диску Солнца|прохождении Венеры по диску Солнца]] в 1874 и 1882 годах была замечена и получила научное признание среди других астрономов, а всего у него было более 450 научных публикаций, в основном по наблюдению за планетами, кометами и астероидами.
+
+За расчёт орбиты астероида [[(433) Эрос]] в 1898 и 1904 годах был удостоен премии по астрономии от [[Национальная академия деи Линчеи|Национальной академии деи Линчеи]], а в 1911 году получил премию [[Французская академия наук|Французской академии наук]].
+
+В знак признания его заслуг одному из астероидов было присвоено его имя {{не переведено 3|(69961) Миллосевич||en|69961 Millosevich}}&lt;ref&gt;{{Книга:Словарь имён малых планет|415}}&lt;/ref&gt;.
+
+== См. также ==
+* [[Ингирами, Джованни|Джованни Ингирами]]
+* [[Ригини, Гульельмо|Гульельмо Ригини]]
+* [[Секки, Анджело|Анджело Секки]]
+
+== Примечания ==
+{{примечания}}
+
+== Ссылки ==
+* [http://www.astropa.unipa.it/biblioteca/Astronomi/M.htm MILLOSEVICH ELIA FILIPPO FRANCESCO GIUSEPPE MARIA (1848, 1919)]{{ref|it}}
+* [https://web.archive.org/web/20020617050808/http://www.dm.unito.it/sism/m_italiani/biografie/tricomi/millosevich.html Elia MILLOSEVICH]{{ref|it}}
+* [http://www.rastko.net/rastko-bo/casopisi/boka/24/17.pdf ILIJA MILOŠEVIĆ — ASTRONOM SVJETSKIH RAZMJERAPOTOMAK BRODOVLASNIKA I POMORSKIH TRGOVACA IZ DOBROTEBIO-BIBLIOGRAFIJA1]{{ref|it}}
+
+{{Внешние ссылки}}
+
+[[Категория:Учёные по алфавиту]]
+[[Категория:Астрономы по алфавиту]]
+[[Категория:Астрономы XIX века]]
+[[Категория:Астрономы XX века]]
+[[Категория:Астрономы Италии]]
+[[Категория:Первооткрыватели астероидов]]</text>
+      <sha1>4bi1qiial0qb1ayvm2x4g4ql4jl5hj0</sha1>
+    </revision>
+  </page>
+</mediawiki>

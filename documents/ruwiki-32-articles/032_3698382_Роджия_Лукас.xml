@@ -1,0 +1,118 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="ru">
+  <siteinfo>
+    <sitename>Википедия</sitename>
+    <dbname>ruwiki</dbname>
+    <base>https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Медиа</namespace>
+      <namespace key="-1" case="first-letter">Служебная</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Обсуждение</namespace>
+      <namespace key="2" case="first-letter">Участник</namespace>
+      <namespace key="3" case="first-letter">Обсуждение участника</namespace>
+      <namespace key="4" case="first-letter">Википедия</namespace>
+      <namespace key="5" case="first-letter">Обсуждение Википедии</namespace>
+      <namespace key="6" case="first-letter">Файл</namespace>
+      <namespace key="7" case="first-letter">Обсуждение файла</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Обсуждение MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Шаблон</namespace>
+      <namespace key="11" case="first-letter">Обсуждение шаблона</namespace>
+      <namespace key="12" case="first-letter">Справка</namespace>
+      <namespace key="13" case="first-letter">Обсуждение справки</namespace>
+      <namespace key="14" case="first-letter">Категория</namespace>
+      <namespace key="15" case="first-letter">Обсуждение категории</namespace>
+      <namespace key="100" case="first-letter">Портал</namespace>
+      <namespace key="101" case="first-letter">Обсуждение портала</namespace>
+      <namespace key="102" case="first-letter">Инкубатор</namespace>
+      <namespace key="103" case="first-letter">Обсуждение Инкубатора</namespace>
+      <namespace key="104" case="first-letter">Проект</namespace>
+      <namespace key="105" case="first-letter">Обсуждение проекта</namespace>
+      <namespace key="106" case="first-letter">Арбитраж</namespace>
+      <namespace key="107" case="first-letter">Обсуждение арбитража</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Модуль</namespace>
+      <namespace key="829" case="first-letter">Обсуждение модуля</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+    </namespaces>
+  </siteinfo>
+    <page>
+    <title>Роджия, Лукас</title>
+    <ns>0</ns>
+    <id>3698382</id>
+    <revision>
+      <id>149136053</id>
+      <parentid>146461915</parentid>
+      <timestamp>2025-10-15T01:59:56Z</timestamp>
+      <contributor>
+        <username>Roxiffe-bot</username>
+        <id>3654421</id>
+      </contributor>
+      <minor />
+      <comment>+ изолированная статья</comment>
+      <origin>149136053</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="6896" sha1="odxf4b0s5xv838mb3q03zrjtvu6qacp" xml:space="preserve">{{Футболист
+| имя = Лукас Роджия
+| полное имя = Лукас Рамос Роджия
+| изображение= 
+| рост = 177
+| позиция = [[Нападающий (футбол)|нападающий]]
+| нынешний клуб = {{Флаг Бразилии|20px}} [[Жувентус (футбольный клуб, Жарагуа-ду-Сул)|Жувентус (Жарагуа-ду-Сул)]]
+| номер =
+| молодёжные клубы = {{спортивная карьера
+|2005—2010|{{Флаг Бразилии|20px}} [[Интернасьонал]]|
+|2012|{{Флаг Италии|20px}} [[Милан (футбольный клуб)|Милан]]|5 (0)}}
+| клубы = {{спортивная карьера
+|2010—2014|{{Флаг Бразилии|20px}} [[Интернасьонал]]|6 (0)
+|2012|{{аренда}}{{Флаг Италии|20px}} [[Милан (футбольный клуб)|Милан]]|0 (0)
+|2014—2015|{{Флаг Португалии|20px}} [[Бейра-Мар]]|1 (0)
+|2015—2016|{{Флаг Бразилии|20px}} [[Жувентуде]]|3 (1)
+|2016|{{Флаг Бразилии|20px}} [[Пасу-Фунду (футбольный клуб)|Пасу-Фунду]]|7 (0)
+|2016—2017|{{Флаг Бразилии|20px}} [[Сан-Паулу (футбольный клуб, Риу-Гранди)|Сан-Паулу (Риу-Гранди)]]|3 (0)
+|2017|{{Флаг Бразилии|20px}} [[Пелотас (футбольный клуб)|Пелотас]]|
+|2018|{{Флаг Бразилии|20px}} [[Униан Рондонополис]]|
+|2018—{{н.в.}}|{{Флаг Бразилии|20px}} [[Жувентус (футбольный клуб, Жарагуа-ду-Сул)|Жувентус (Жарагуа-ду-Сул)]]|6 (0)
+}}
+| обновление данных о клубе = 8.08.2018
+}}
+'''Лу́кас Ра́мос Ро́джия''' ({{lang-pt|Lucas Ramos Roggia}}; 21 января 1991, [[Санта-Мария (Риу-Гранди-ду-Сул)|Санта-Мария]], [[Риу-Гранди-ду-Сул]]) — бразильский футболист, [[Нападающий (футбол)|нападающий]] клуба «[[Жувентус (футбольный клуб, Жарагуа-ду-Сул)|Жувентус]]» из [[Жарагуа-ду-Сул]].
+
+== Карьера ==
+Лукас Роджия начал карьеру в родном городе [[Санта-Мария (Риу-Гранди-ду-Сул)|Санта-Мария]]. В 14 лет он переехал в школу клуба «[[Интернасьонал]]». Вместе с молодёжной командой смог дважды выиграть [[Кубок ФГВ]], чемпионат Бразилии среди игроков младше 23 лет и один чемпионат штата Риу-Гранди-ду-Сул. С 2010 года Роджия стал привлекаться к тренировкам с основном составом «Интернасьонала». 31 июля 2011 года он дебютировал в основе команды в матче с «[[Атлетико Гоияниенсе]]», который завершился нулевой ничьей&lt;ref&gt;[http://www.transfermarkt.it/it/sport-club-internacional_atletico-clube-goianiense-gospielbericht/index/spielbericht_1093757.html Internacional Atlético-GO]&lt;/ref&gt;. В том же году он помог клубу выиграть [[Лига Гаушу|чемпионат штата Риу-Гранди-ду-Сул]] и поехал с командой на [[Audi Cup 2011|Кубок Ауди]], где играл против европейских команд, «[[Барселона (футбольный клуб)|Барселоны]]» и «[[Милан (футбольный клуб)|Милана]]»&lt;ref&gt;{{Cite web |url=http://www.sambafoot.com/en/news/28103_inter_s_lucas_roggia_joins_ac_milan_on_loan.html |title=Inter's Lucas Roggia joins AC Milan on loan |access-date=2012-02-01 |archive-date=2012-02-02 |archive-url=https://web.archive.org/web/20120202223129/http://www.sambafoot.com/en/news/28103_inter_s_lucas_roggia_joins_ac_milan_on_loan.html |url-status=live }}&lt;/ref&gt;.
+
+31 января 2012 года Роджия перешёл в «Милан», который арендовал футболиста на один год&lt;ref&gt;{{Cite web |url=http://www.sportdialog.ru/new/lukas-rodzha-perekhodit-v-milan |title=Лукас Роджа переходит в «Милан» |access-date=2012-02-01 |archive-date=2016-03-05 |archive-url=https://web.archive.org/web/20160305161837/http://sportdialog.ru/new/lukas-rodzha-perekhodit-v-milan |url-status=live }}&lt;/ref&gt;, но уже спустя полгода вернулся обратно&lt;ref&gt;{{Cite web |url=http://www.milannews.it/calciomercato-milan/termina-il-prestito-di-lucas-roggia-84137 |title=Termina il prestito di Lucas Roggia |access-date=2017-04-22 |archive-date=2017-04-23 |archive-url=https://web.archive.org/web/20170423065353/http://www.milannews.it/calciomercato-milan/termina-il-prestito-di-lucas-roggia-84137 |url-status=live }}&lt;/ref&gt;. Пробиться в основной состав «Интернасьонала» ему не удалось, и в 2014 году Лукас перебрался в португальский «[[Бейра-Мар]]»&lt;ref&gt;{{Cite web |url=http://desporto.sapo.pt/futebol/segunda_liga/artigo/2014/09/01/beira-mar-garante-avan-ado-lucas-roggia |title=Beira-Mar garante avançado Lucas Roggia |access-date=2017-04-22 |archive-date=2017-04-23 |archive-url=https://web.archive.org/web/20170423070938/http://desporto.sapo.pt/futebol/segunda_liga/artigo/2014/09/01/beira-mar-garante-avan-ado-lucas-roggia |url-status=live }}&lt;/ref&gt;. Здесь он сыграл всего один матч, летом вернулся в Бразилию.
+
+== Достижения ==
+* [[Лига Гаушу|Чемпион штата Риу-Гранди-ду-Сул]]: 2011, 2013
+* Обладатель Кубка Пиратини: 2013
+
+== Примечания ==
+{{примечания}}
+
+== Ссылки ==
+* {{sambafoot|7425_lucas_roggia}}
+* {{soccerway|113531}}
+* {{transfermarkt|121987}}
+* {{zerozero|132183}}
+
+{{Brazil-footy-bio-stub}}
+{{Внешние ссылки}}
+
+{{Изолированная статья|дата=2012-02-01}}
+[[Категория:Футболисты Бразилии]]
+[[Категория:Игроки ФК «Интернасьонал»]]
+[[Категория:Игроки ФК «Бейра-Мар»]]
+[[Категория:Игроки ФК «Жувентуде»]]
+[[Категория:Игроки ФК «Пелотас»]]
+[[Категория:Игроки ФК «Униан Рондонополис»]]
+[[Категория:Игроки ФК «Жувентус» Жарагуа-ду-Сул]]</text>
+      <sha1>odxf4b0s5xv838mb3q03zrjtvu6qacp</sha1>
+    </revision>
+  </page>
+</mediawiki>

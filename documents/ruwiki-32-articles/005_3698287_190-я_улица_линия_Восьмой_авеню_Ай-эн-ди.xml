@@ -1,0 +1,99 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="ru">
+  <siteinfo>
+    <sitename>Википедия</sitename>
+    <dbname>ruwiki</dbname>
+    <base>https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Медиа</namespace>
+      <namespace key="-1" case="first-letter">Служебная</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Обсуждение</namespace>
+      <namespace key="2" case="first-letter">Участник</namespace>
+      <namespace key="3" case="first-letter">Обсуждение участника</namespace>
+      <namespace key="4" case="first-letter">Википедия</namespace>
+      <namespace key="5" case="first-letter">Обсуждение Википедии</namespace>
+      <namespace key="6" case="first-letter">Файл</namespace>
+      <namespace key="7" case="first-letter">Обсуждение файла</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Обсуждение MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Шаблон</namespace>
+      <namespace key="11" case="first-letter">Обсуждение шаблона</namespace>
+      <namespace key="12" case="first-letter">Справка</namespace>
+      <namespace key="13" case="first-letter">Обсуждение справки</namespace>
+      <namespace key="14" case="first-letter">Категория</namespace>
+      <namespace key="15" case="first-letter">Обсуждение категории</namespace>
+      <namespace key="100" case="first-letter">Портал</namespace>
+      <namespace key="101" case="first-letter">Обсуждение портала</namespace>
+      <namespace key="102" case="first-letter">Инкубатор</namespace>
+      <namespace key="103" case="first-letter">Обсуждение Инкубатора</namespace>
+      <namespace key="104" case="first-letter">Проект</namespace>
+      <namespace key="105" case="first-letter">Обсуждение проекта</namespace>
+      <namespace key="106" case="first-letter">Арбитраж</namespace>
+      <namespace key="107" case="first-letter">Обсуждение арбитража</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Модуль</namespace>
+      <namespace key="829" case="first-letter">Обсуждение модуля</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+    </namespaces>
+  </siteinfo>
+    <page>
+    <title>190-я улица (линия Восьмой авеню, Ай-эн-ди)</title>
+    <ns>0</ns>
+    <id>3698287</id>
+    <revision>
+      <id>149933844</id>
+      <parentid>139971210</parentid>
+      <timestamp>2025-11-15T13:15:50Z</timestamp>
+      <contributor>
+        <username>Alex NB OT</username>
+        <id>2477142</id>
+      </contributor>
+      <minor />
+      <comment>унификация языковых шаблонов</comment>
+      <origin>149933844</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="5064" sha1="smwzoj05q8me3vcs4o86zy7qhy1cve5" xml:space="preserve">{{Станция Нью-Йоркского метрополитена
+|Изображение = 190th Street IND Eighth Avenue 2.JPG
+|Подпись =
+|Старые названия = 190th Street — Overlook Terrace
+|Округ = [[Вашингтон-Хайтс (Манхэттен)|Вашингтон-Хайтс]]
+|Число платформ = 2
+|Тип платформы = боковые
+|Выход к = 190-я улица, [[Форт-Вашингтон-авеню (Манхэттен)|Форт-Вашингтон-авеню]]
+}}
+{{NYCS SL side 2|style=float:left;margin-right:1em;}}
+
+{{NYCS station prose|Станция находится в [[Манхэттен]]е, в районе [[Вашингтон-Хайтс (Манхэттен)|Вашингтон-Хайтс]], на пересечении 190-й улицы с [[Форт-Вашингтон-авеню (Манхэттен)|Форт-Вашингтон-авеню]], возле парка ''Форт-Трайон-парк''.}} Открыта [[10 сентября]] [[1932 год]]а, вместе с другими станциями линии (за исключением трёх самых южных, открытых несколько позже).
+
+Станция состоит из двух путей и двух боковых платформ. Так как станция расположена довольно глубоко (это связано с сильной холмистостью района [[Вашингтон-Хайтс (Манхэттен)|Вашингтон-Хайтс]]), доступ к платформам обеспечивают лифты (расположенные снаружи от [[турникет]]ов и потому использующиеся также просто пешеходами, а не только пассажирами метро). Платформа в сторону к [[Инвуд — 207-я улица (линия Восьмой авеню, Ай-эн-ди)|Inwood — 207th Street]] работает только на выход,{{Нет АИ|11|8|2020}} это связано с очень низким пассажиропотоком в ту сторону (дальше идут всего две станции). Со станции выходы приводят к 190-й улице, [[Форт-Вашингтон-авеню (Манхэттен)|Форт-Вашингтон-авеню]] и Беннет-авеню. Беннет-авеню расположена несколько ниже станции, поэтому к ней ведёт пешеходный тоннель. В 2005 году эта станция была включена в ''Национальный список исторических мест'' США.&lt;!-- Инвуд — 207-я улица --&gt;
+
+&lt;gallery&gt;
+Файл:190th Street IND Eighth Avenue 1.JPG|Мозаика
+Файл:190th Street IND Eighth Avenue 3.JPG|Мозаика со старым названием
+Файл:IND 190 A st jeh.JPG|Форт-Вашингтон-авеню
+Файл:190th Street subway station Bennett Avenue entrance.jpg|Выход на Беннет-авеню
+Файл:A train 20.jpg|Поезд '''A''' прибывает к восточной платформе (на [[Инвуд — 207-я улица (линия Восьмой авеню, Ай-эн-ди)|Inwood]])&lt;!-- Инвуд --&gt;
+Файл:190th Street Passageway.jpg|Турникетный зал на выходе к Беннет-авеню
+&lt;/gallery&gt;
+
+== Примечания ==
+{{Примечания}}
+
+== Ссылки ==
+* nycsubway.org — [http://www.nycsubway.org/perl/stations?7:117 190th Street/Overlook Terrace] {{Wayback|url=http://www.nycsubway.org/perl/stations?7:117 |date=20120310055912 }}{{ref|en}}
+* Station Reporter — [https://web.archive.org/web/20131030103057/http://www.stationreporter.net/aleff.htm A Lefferts]{{ref|en}}
+* Station Reporter — [https://web.archive.org/web/20150113023917/http://www.stationreporter.net/arock.htm A Rockaway]{{ref|en}}
+* [https://web.archive.org/web/20080223195239/http://www.brorson.com/neighborhood/WashingtonHeightsTour.html A Saturday walk through Washington Heights]{{ref|en}}
+* [http://maps.google.com/maps?f=q&amp;source=s_q&amp;hl=en&amp;geocode=&amp;q=New+York+City&amp;sll=37.0625,-95.677068&amp;sspn=34.945679,78.398437&amp;ie=UTF8&amp;hq=&amp;hnear=New+York&amp;ll=40.858876,-73.934383&amp;spn=0.004073,0.013658&amp;z=17&amp;layer=c&amp;cbll=40.858956,-73.934339&amp;panoid=_CqYNccKnrcasgQOkENdZA&amp;cbp=12,114.91,,0,-1.43 Fort Washington Avenue entrance from Google Maps Street View]{{ref|en}}
+* [http://maps.google.com/maps?f=q&amp;source=s_q&amp;hl=en&amp;geocode=&amp;q=New+York+City&amp;sll=37.0625,-95.677068&amp;sspn=34.945679,78.398437&amp;ie=UTF8&amp;hq=&amp;hnear=New+York&amp;ll=40.858957,-73.93257&amp;spn=0.004073,0.013658&amp;z=17&amp;layer=c&amp;cbll=40.858872,-73.932616&amp;panoid=S5mKCXyYbnMCeSPwSwPp8g&amp;cbp=12,314.78,,0,1.18 Bennett Avenue entrance from Google Maps Street View]{{ref|en}}
+{{Станции Нью-Йоркского метрополитена}}
+[[Категория:Появились в 1932 году в Нью-Йорке]]</text>
+      <sha1>smwzoj05q8me3vcs4o86zy7qhy1cve5</sha1>
+    </revision>
+  </page>
+</mediawiki>

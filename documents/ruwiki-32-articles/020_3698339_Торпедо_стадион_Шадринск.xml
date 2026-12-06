@@ -1,0 +1,106 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="ru">
+  <siteinfo>
+    <sitename>Википедия</sitename>
+    <dbname>ruwiki</dbname>
+    <base>https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Медиа</namespace>
+      <namespace key="-1" case="first-letter">Служебная</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Обсуждение</namespace>
+      <namespace key="2" case="first-letter">Участник</namespace>
+      <namespace key="3" case="first-letter">Обсуждение участника</namespace>
+      <namespace key="4" case="first-letter">Википедия</namespace>
+      <namespace key="5" case="first-letter">Обсуждение Википедии</namespace>
+      <namespace key="6" case="first-letter">Файл</namespace>
+      <namespace key="7" case="first-letter">Обсуждение файла</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Обсуждение MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Шаблон</namespace>
+      <namespace key="11" case="first-letter">Обсуждение шаблона</namespace>
+      <namespace key="12" case="first-letter">Справка</namespace>
+      <namespace key="13" case="first-letter">Обсуждение справки</namespace>
+      <namespace key="14" case="first-letter">Категория</namespace>
+      <namespace key="15" case="first-letter">Обсуждение категории</namespace>
+      <namespace key="100" case="first-letter">Портал</namespace>
+      <namespace key="101" case="first-letter">Обсуждение портала</namespace>
+      <namespace key="102" case="first-letter">Инкубатор</namespace>
+      <namespace key="103" case="first-letter">Обсуждение Инкубатора</namespace>
+      <namespace key="104" case="first-letter">Проект</namespace>
+      <namespace key="105" case="first-letter">Обсуждение проекта</namespace>
+      <namespace key="106" case="first-letter">Арбитраж</namespace>
+      <namespace key="107" case="first-letter">Обсуждение арбитража</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Модуль</namespace>
+      <namespace key="829" case="first-letter">Обсуждение модуля</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+    </namespaces>
+  </siteinfo>
+    <page>
+    <title>Торпедо (стадион, Шадринск)</title>
+    <ns>0</ns>
+    <id>3698339</id>
+    <revision>
+      <id>100524998</id>
+      <parentid>75715545</parentid>
+      <timestamp>2019-06-20T06:21:15Z</timestamp>
+      <contributor>
+        <username>InternetArchiveBot</username>
+        <id>2088697</id>
+      </contributor>
+      <comment>Спасено источников — 2, отмечено мёртвыми — 0. [[:en:User talk:InternetArchiveBot|Сообщить об ошибке]]. См. [[:m:InternetArchiveBot/FAQ/ru|FAQ]]. #IABot (v2.0beta15)</comment>
+      <origin>100524998</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="3885" sha1="5dclfuojmh93n7g8brg0dand3pgfagq" xml:space="preserve">{{Значения|Торпедо (стадион)}}
+{{Стадион
+|местоположение     = [[Шадринск]], [[Курганская область]], [[Россия]]
+|название           = Торпедо
+|изображение        = 
+|lat_dir = N|lat_deg =56.082819
+ |lon_dir = E|lon_deg =63.628079
+ |region        = RU
+ |CoordScale    =  3000
+|построен           = 1941
+|открыт             = [[1941 год]]
+|реконструирован    = [[2006 год]]
+|директор           = [[Таскаев, Александр Валентинович|Александр Таскаев]]
+|вместимость        = 5000
+|команда            = «[[Торпедо (футбольный клуб, Шадринск)|Торпедо]]»&lt;br /&gt;«[[Торпедо—2 (футбольный клуб, Шадринск)|Торпедо—2]]»
+|}}
+
+'''«Торпе́до»''' — спортивный [[стадион]], расположенный в городе [[Шадринск]], [[Курганская область]], [[Россия]]. Введён в эксплуатацию в [[1941 год]]у, вместимость стадиона 5000 зрителей.
+
+Собственником стадиона «Торпедо» со времен его постройки являлся Шадринский автоагрегатный завод. Но в [[2009 год]]у собственником стадиона стала администрация города Шадринска. Также кроме футбольного поля на многофункциональном стадионе «Торпедо» в 1970-е годы был возведен спортивный павильон и хоккейный корт, а в [[1995 год]]у был построен спортивный зал для игровых видов спорта. Последняя реконструкция затронула освещение и покрытие беговых дорожек.
+
+Все спортивные объекты стадиона «Торпедо»:
+* Футбольное поле с естественным травяным покрытием площадью 7000 м²;
+* 6 беговых дорожек (покрыты современным эластичным покрытием) длинной 400 м;
+* Сектор для прыжков в длину;
+* Сектор для толкания ядра;
+* Хоккейный корт площадью 1800 м²;
+* Спортивный зал для игровых видов спорта (баскетбол, мини-футбол, теннис, волейбол) площадью 648 м².
+
+А также в Шадринске на стадионе «Торпедо» проходит [[чемпионат России по спидвею]].
+
+== Адрес ==
+* [[Россия]], [[Курганская область]], г. [[Шадринск]], ул. Октябрьская 101.
+
+== Ссылки ==
+* [http://www.sport.kurganobl.ru/3906.html Стадион «Торпедо»]
+* [https://web.archive.org/web/20120209010140/http://torpedo.shadrinsk.info/stadium/ Стадион «Торпедо» на оф. сайте команды]
+* [https://web.archive.org/web/20160306011251/http://www.russpeedway.ru/index.php?option=com_content&amp;view=article&amp;id=88:2011-03-02-15-37-40&amp;catid=4:2011-02-05-19-23-08 Шадринское побоище]
+* [http://futzone.net/library/index.php?id=781 «Торпедо» Шадринск]
+
+[[Категория:Спортивные сооружения Шадринска]]
+[[Категория:Футбольные стадионы России]]
+[[Категория:Многофункциональные стадионы России]]
+[[Категория:Спидвейные треки России]]</text>
+      <sha1>5dclfuojmh93n7g8brg0dand3pgfagq</sha1>
+    </revision>
+  </page>
+</mediawiki>

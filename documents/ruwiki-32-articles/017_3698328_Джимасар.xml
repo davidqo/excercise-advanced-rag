@@ -1,0 +1,94 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="ru">
+  <siteinfo>
+    <sitename>Википедия</sitename>
+    <dbname>ruwiki</dbname>
+    <base>https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Медиа</namespace>
+      <namespace key="-1" case="first-letter">Служебная</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Обсуждение</namespace>
+      <namespace key="2" case="first-letter">Участник</namespace>
+      <namespace key="3" case="first-letter">Обсуждение участника</namespace>
+      <namespace key="4" case="first-letter">Википедия</namespace>
+      <namespace key="5" case="first-letter">Обсуждение Википедии</namespace>
+      <namespace key="6" case="first-letter">Файл</namespace>
+      <namespace key="7" case="first-letter">Обсуждение файла</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Обсуждение MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Шаблон</namespace>
+      <namespace key="11" case="first-letter">Обсуждение шаблона</namespace>
+      <namespace key="12" case="first-letter">Справка</namespace>
+      <namespace key="13" case="first-letter">Обсуждение справки</namespace>
+      <namespace key="14" case="first-letter">Категория</namespace>
+      <namespace key="15" case="first-letter">Обсуждение категории</namespace>
+      <namespace key="100" case="first-letter">Портал</namespace>
+      <namespace key="101" case="first-letter">Обсуждение портала</namespace>
+      <namespace key="102" case="first-letter">Инкубатор</namespace>
+      <namespace key="103" case="first-letter">Обсуждение Инкубатора</namespace>
+      <namespace key="104" case="first-letter">Проект</namespace>
+      <namespace key="105" case="first-letter">Обсуждение проекта</namespace>
+      <namespace key="106" case="first-letter">Арбитраж</namespace>
+      <namespace key="107" case="first-letter">Обсуждение арбитража</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Модуль</namespace>
+      <namespace key="829" case="first-letter">Обсуждение модуля</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+    </namespaces>
+  </siteinfo>
+    <page>
+    <title>Джимасар</title>
+    <ns>0</ns>
+    <id>3698328</id>
+    <revision>
+      <id>155763183</id>
+      <parentid>155148273</parentid>
+      <timestamp>2026-10-23T12:09:51Z</timestamp>
+      <contributor>
+        <username>Alex NB OT</username>
+        <id>2477142</id>
+      </contributor>
+      <minor />
+      <comment>/* Примечания */ [[Категория:Википедия:Статьи с источниками из Викиданных]]</comment>
+      <origin>155763183</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="4028" sha1="m0t6mri8iev431qixoy2xhk1gbbw7k2" xml:space="preserve">{{Уезд Китая
+|тип                           = Уезды КНР{{!}}Уезд
+|ВышестоящаяАЕРодПадеж         = в составе Чанцзи-Хуэйского автономного округа
+|русское название              = Джимасар
+|оригинальное название         = {{lang-ug2|جىمىسار}}
+|тип АЕ провинциального уровня = [[Автономный район (КНР)|Автономный район]]
+|АЕ провинциального уровня     = Синьцзян-Уйгурский автономный район{{!}}Синьцзян-Уйгурский
+|тип АЕ окружного уровня       = [[Автономный округ (КНР)|Автономный округ]]
+|АЕ окружного уровня           = Чанцзи-Хуэйский автономный округ{{!}}Чанцзи-Хуэйский
+}}
+'''Уезд Джимасар''' ({{lang-ug2|جىمىسار ناھىيىسى}}, Jimisar Nah̡iyisi, {{Китайский||吉木萨尔县|Jímùsà'ěr xiàn}}) — уезд [[Чанцзи-Хуэйский автономный округ|Чанцзи-Хуэйского автономного округа]] [[Синьцзян-Уйгурский автономный район|Синьцзян-Уйгурского автономного района]] [[КНР]].
+
+== История ==
+В древности (во времена [[Империя Хань|империи Хань]]) здесь располагалось княжество Юйлиши (郁立師國), ставка вана располагалась в долине Нэйдо (內咄谷). Население: 190 семей, 1 445 человек, из них 331 воин. Китайская администрация: Фуго-хоу (輔國侯, наместник), два офицера и переводчик. На севере от княжества кочевали [[хунну]]. На юге уезда располагалось княжество заднее или северное Чэши (車師後), ставка вана располагалась в долине Уту (務塗). Население: 595 семей, 4 774 человек, из них 1 890 воинов. Китайская администрация: Цзиху-хоу (擊胡侯, наместник), пять офицеров и переводчик.
+
+С VIII века здесь находился город [[Бешбалык]] — столица [[Уйгурский каганат|Уйгурского каганата]]. Город был заброшен в XIII веке из-за войн между [[Чагатайский улус|Чагатайским улусом]] и [[Юань (династия)|империей Юань]].
+
+В 1772 году [[Цинская империя|цинскими]] властями в этих местах была построена крепость Кайань (恺安城), с 1776 года эти земли вошли в состав уезда [[Фукан]]. В 1902 году здесь был создан уезд Фуюань (孚远县), подчинённый [[Урумчи]]. С 1943 года уезд вошёл в состав Специального района Урумчи. В 1954 году уезд был переименован в Джимасар. В 1958 году уезд был передан в состав Чанцзи-Хуэйского автономного округа.
+
+== Административное деление ==
+Уезд Джимасар делится на 6 [[Посёлок (КНР)|посёлка]] и 3 [[Волость (КНР)|волостей]].
+
+== Примечания ==
+{{примечания}}
+
+== Ссылки ==
+* {{xzqh|10129|NAME=Уезд Джимасар}}
+
+{{Внешние ссылки}}
+
+[[Категория:Уезды Синьцзян-Уйгурского автономного района]]</text>
+      <sha1>m0t6mri8iev431qixoy2xhk1gbbw7k2</sha1>
+    </revision>
+  </page>
+</mediawiki>

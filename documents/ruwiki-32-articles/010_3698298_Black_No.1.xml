@@ -1,0 +1,133 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="ru">
+  <siteinfo>
+    <sitename>Википедия</sitename>
+    <dbname>ruwiki</dbname>
+    <base>https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Медиа</namespace>
+      <namespace key="-1" case="first-letter">Служебная</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Обсуждение</namespace>
+      <namespace key="2" case="first-letter">Участник</namespace>
+      <namespace key="3" case="first-letter">Обсуждение участника</namespace>
+      <namespace key="4" case="first-letter">Википедия</namespace>
+      <namespace key="5" case="first-letter">Обсуждение Википедии</namespace>
+      <namespace key="6" case="first-letter">Файл</namespace>
+      <namespace key="7" case="first-letter">Обсуждение файла</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Обсуждение MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Шаблон</namespace>
+      <namespace key="11" case="first-letter">Обсуждение шаблона</namespace>
+      <namespace key="12" case="first-letter">Справка</namespace>
+      <namespace key="13" case="first-letter">Обсуждение справки</namespace>
+      <namespace key="14" case="first-letter">Категория</namespace>
+      <namespace key="15" case="first-letter">Обсуждение категории</namespace>
+      <namespace key="100" case="first-letter">Портал</namespace>
+      <namespace key="101" case="first-letter">Обсуждение портала</namespace>
+      <namespace key="102" case="first-letter">Инкубатор</namespace>
+      <namespace key="103" case="first-letter">Обсуждение Инкубатора</namespace>
+      <namespace key="104" case="first-letter">Проект</namespace>
+      <namespace key="105" case="first-letter">Обсуждение проекта</namespace>
+      <namespace key="106" case="first-letter">Арбитраж</namespace>
+      <namespace key="107" case="first-letter">Обсуждение арбитража</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Модуль</namespace>
+      <namespace key="829" case="first-letter">Обсуждение модуля</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+    </namespaces>
+  </siteinfo>
+    <page>
+    <title>Black No.1</title>
+    <ns>0</ns>
+    <id>3698298</id>
+    <revision>
+      <id>149433812</id>
+      <parentid>146462025</parentid>
+      <timestamp>2025-10-29T10:19:21Z</timestamp>
+      <contributor>
+        <username>Alex NB OT</username>
+        <id>2477142</id>
+      </contributor>
+      <minor />
+      <comment>шаблон {{[[Шаблон:Внешние ссылки|Внешние ссылки]]}} по [[Special:Diff/149414213|запросу]]</comment>
+      <origin>149433812</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="6746" sha1="kj46pam7a3r450ht29iipkg43301g5q" xml:space="preserve">{{Сингл
+| Название     = Black No. 1 (Little Miss Scare-All)
+| Обложка      = Black_No.1_(Little_Miss_Scare-All).jpg
+| Исполнитель  = группы [[Type O Negative]]
+| Альбом       = [[Bloody Kisses]]
+| Дата выпуска = 1993
+| Дата записи  = 1993
+| Жанр         =
+| Жанры        = {{flatlist|
+* [[готик-метал]] 
+
+}}
+| Язык         = [[английский]]
+| Длительность = 11:16
+| Продюсер     =
+| Продюсеры    = {{flatlist|
+* [[Питер Стил]]
+* [[Джош Сильвер]]&lt;ref&gt;{{cite web |url=https://www.revolvermag.com/music/why-type-o-negatives-bloody-kisses-sounds-nothing-and-nothing-after |title=Why Type O Negative's 'Bloody Kisses' &quot;Sounds Like Nothing Before and Nothing After&quot; |last=Wiederhorn |first=Jon |work=[[Revolver (журнал)|Revolver]] |date=2018-08-17 |access-date=2020-04-30 |archive-date=2022-08-29 |archive-url=https://web.archive.org/web/20220829014953/https://www.revolvermag.com/music/why-type-o-negatives-bloody-kisses-sounds-nothing-and-nothing-after |url-status=live }}&lt;/ref&gt;
+}}
+| Композитор   = Питер Стил
+| Композиторы  =
+| Автор слов   = Питер Стил
+| Авторы слов  = 
+| Автор песни  =
+| Авторы песни =
+| Лейблы       = [[Roadrunner Records]]
+| Хронология   =
+| Предыдущий   =
+| Пред_год     =
+| Год          = 1993
+| Следующий    = [[Christian Woman]]
+| След_год     = 1993
+| Ещё          = 
+}}
+
+«'''Black No.1 (Little Miss Scare-All)'''» ({{lang-ru|Чёрный № 1: маленькая мисс Страшилка}}) — первый [[сингл]] американской [[готик-метал]] группы [[Type O Negative]], и первый с альбома [[1993 год|1993]] года ''[[Bloody Kisses]]''. Это саркастическая ода девушкам-[[Готы (субкультура)|готам]], прототипом героини которой послужила самовлюблённая бывшая девушка певца [[Стил, Питер|Питера Стила]]; название песни отсылает к популярной чёрной краске для волос&lt;ref&gt;{{cite book |title=Encyclopedia Gothica |url=https://archive.org/details/encyclopediagoth0000lado |publisher=ECW Press |year=2011 |last=Ladouceur |first=Liisa |isbn=9781770410244 |page=[https://archive.org/details/encyclopediagoth0000lado/page/23 23]}}&lt;/ref&gt;. Песня стала одной из самых знаменитых и любимых у поклонников, она исполнялась практически на каждом концерте с 1993 года.
+
+== О песне ==
+Песня была написана вокалистом Питером Стилом во время вождения мусоровоза. Во время интервью ''[[Revolver (журнал)|Revolver]]'' он заявил: «Я три часа стоял в очереди, чтобы сбросить 40 кубических ярдов человеческих отходов на морской пересадочной станции на Гамильтон-авеню, и я написал песню в своей голове. Я не шучу»&lt;ref&gt;{{cite web |url=https://www.revolvermag.com/music/bloody-kisses-10-things-you-didnt-know-type-o-negatives-masterpiece |title='BLOODY KISSES': 10 THINGS YOU DIDN'T KNOW TYPE O NEGATIVE'S MASTERPIECE |author=Revolver Staff |publisher=Revolver |date=2018-08-16 |access-date=2020-04-30 |archive-date=2022-06-02 |archive-url=https://web.archive.org/web/20220602135848/https://www.revolvermag.com/music/bloody-kisses-10-things-you-didnt-know-type-o-negatives-masterpiece |url-status=live }}&lt;/ref&gt;.
+
+Это, пожалуй, их самая известная песня; хотя она так и не попала в [[Billboard Hot 100]], она стала их самым продаваемым синглом и стала основой шоу [[MTV]] ''[[Headbangers Ball]]''&lt;ref name=&quot;Inc.1995&quot;&gt;{{cite book|title=Billboard|url=https://books.google.com/books?id=yAsEAAAAMBAJ&amp;pg=PT96|date=1995-02-11|publisher=Nielsen Business Media, Inc.|page=96|id={{ISSN|0006-2510}}}} {{Cite web |url=https://books.google.com/books?id=yAsEAAAAMBAJ&amp;pg=PT96 |title=Источник |access-date=2022-07-13 |archive-date=2022-07-13 |archive-url=https://web.archive.org/web/20220713190037/https://books.google.com/books?id=yAsEAAAAMBAJ&amp;pg=PT96 |url-status=unfit }}&lt;/ref&gt;.
+
+== Клип ==
+Режиссёр клипа выступил Пэррис Мэйхью&lt;ref&gt;{{cite web |url=http://www.vh1.com/video/type-o-negative/305610/black-no-1.jhtml |archive-url=https://web.archive.org/web/20160303223507/http://www.vh1.com/video/type-o-negative/305610/black-no-1.jhtml |url-status=dead |archive-date=2016-03-03 |title=&quot;Black No. 1&quot; by Type O Negative |publisher=VH1 |date=1996-07-22 |access-date=2020-04-30 }}&lt;/ref&gt;. Песня для клипа была обрезана: с одиннадцати минут до четырёх с половиной, сам клип снят в черно-белом тоне, хотя глаза [[Питер Стил|Питера Стила]] подсвечены зеленым цветом. В клипе группа использует классические инструменты: контрабас, акустическую гитару и клавесин. В клипе показывается тусовка готов, посреди которой и играет группа.
+
+== Список композиций ==
+* «Black No. 1 (Little Miss Scare-All)» (перемонтирована)
+* «Christian Woman» (перемонтирована)
+* «Summer Breeze» — кавер на Seals and Crofts (Джим Силс, Дэш Крофтс) (перемонтирована)
+* «We Hate Everyone» (перемонтирована)
+
+== Участники записи ==
+* [[Стил, Питер|Питер Стил]] — вокал, бас-гитара
+* [[Джош Сильвер]] — клавишные, бэк-вокал
+* [[Кенни Хики]] — гитара, бэк-вокал
+* Сол Абрускато — ударные, перкуссия
+
+== Примечания ==
+{{примечания}}
+
+== Ссылки ==
+* {{youtube|vFwYJYl5GUQ|Музыкальный видеоклип}}
+
+{{Type O Negative}}
+
+{{Внешние ссылки}}
+
+[[Категория:Синглы 1993 года]]
+[[Категория:Синглы Roadrunner Records]]
+[[Категория:Синглы Type O Negative]]</text>
+      <sha1>kj46pam7a3r450ht29iipkg43301g5q</sha1>
+    </revision>
+  </page>
+</mediawiki>

@@ -1,0 +1,97 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="ru">
+  <siteinfo>
+    <sitename>Википедия</sitename>
+    <dbname>ruwiki</dbname>
+    <base>https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Медиа</namespace>
+      <namespace key="-1" case="first-letter">Служебная</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Обсуждение</namespace>
+      <namespace key="2" case="first-letter">Участник</namespace>
+      <namespace key="3" case="first-letter">Обсуждение участника</namespace>
+      <namespace key="4" case="first-letter">Википедия</namespace>
+      <namespace key="5" case="first-letter">Обсуждение Википедии</namespace>
+      <namespace key="6" case="first-letter">Файл</namespace>
+      <namespace key="7" case="first-letter">Обсуждение файла</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Обсуждение MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Шаблон</namespace>
+      <namespace key="11" case="first-letter">Обсуждение шаблона</namespace>
+      <namespace key="12" case="first-letter">Справка</namespace>
+      <namespace key="13" case="first-letter">Обсуждение справки</namespace>
+      <namespace key="14" case="first-letter">Категория</namespace>
+      <namespace key="15" case="first-letter">Обсуждение категории</namespace>
+      <namespace key="100" case="first-letter">Портал</namespace>
+      <namespace key="101" case="first-letter">Обсуждение портала</namespace>
+      <namespace key="102" case="first-letter">Инкубатор</namespace>
+      <namespace key="103" case="first-letter">Обсуждение Инкубатора</namespace>
+      <namespace key="104" case="first-letter">Проект</namespace>
+      <namespace key="105" case="first-letter">Обсуждение проекта</namespace>
+      <namespace key="106" case="first-letter">Арбитраж</namespace>
+      <namespace key="107" case="first-letter">Обсуждение арбитража</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Модуль</namespace>
+      <namespace key="829" case="first-letter">Обсуждение модуля</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+    </namespaces>
+  </siteinfo>
+    <page>
+    <title>TNFSF14</title>
+    <ns>0</ns>
+    <id>3698272</id>
+    <revision>
+      <id>156357136</id>
+      <parentid>154209223</parentid>
+      <timestamp>2026-11-24T15:42:48Z</timestamp>
+      <contributor>
+        <username>Роган Борн (bot)</username>
+        <id>3960038</id>
+      </contributor>
+      <minor />
+      <comment>Бот: добавление параметра lang в шаблоны цитирования</comment>
+      <origin>156357136</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="6788" sha1="1ylcht9lr17z5f7zmva5mip30gj94vz" xml:space="preserve">{{Infobox_gene}}
+'''TNFSF14''' (член надсемейства (лигандов) факторов некроза опухоли 14, {{lang-en|tumor necrosis factor (ligand) superfamily member 14}}) — внеклеточный [[белок]], провоспалительный [[цитокин]] из надсемейства [[Факторы некроза опухоли|факторов некроза опухоли]] (''TNF'').
+
+== Функции ==
+''TNFSF14'' активирует ядерный транскрипционный фактор [[NF-kB]], стимулирует пролиферацию [[T-лимфоцит]]ов, ингибирует рост аденокарциномы ''HT-29''. Кроме этого, является рецептором вируса ''[[Herpes simplex]]''.
+
+== Структура ==
+Существует в двух формах: полной мембрано-связанной (240 [[аминокислоты|аминокислот]] ) с молекулярной массой 26,35 кДа и свободной, или растворимой, которая образуется после отщепления первых ок. 82 аминокислот (158 аминокислот). Мембранная форма содержит цитозольный, трансмембранный и внеклеточный участки. Растворимая форма включает только внеклеточный фрагмент. ''TNFSF14'' образует тример.&lt;ref name=Uniprot&gt;{{Cite web |url=http://www.uniprot.org/uniprot/O43557 |title=Uniprot database entry for CD258 (accession number O43557) |access-date=2012-02-01 |archive-date=2017-09-24 |archive-url=https://web.archive.org/web/20170924005519/http://www.uniprot.org/uniprot/O43557 |url-status=live |lang=en }}&lt;/ref&gt;
+
+== Тканевая специфичность ==
+В основном находится в селезёнке, в меньшей степени — в [[Головной мозг|мозге]]. Слабо представлен в периферической лимфоидной ткани, плаценте, печени, лёгких, червеобразном отростке и в почках.
+
+== Взаимодействия ==
+''TNFSF14'' взаимодействует с рецепторами [[TNFRSF14]],&lt;ref name=pmid11390428&gt;{{статья |заглавие=Modulation of T-cell responses to alloantigens by TR6/DcR3 |ссылка=https://archive.org/details/sim_journal-of-clinical-investigation_2001-06_107_11/page/1459 |издание=[[Journal of Clinical Investigation|J. Clin. Invest.]] |том=107 |номер=11 |страницы=1459—1468 |место=United States |issn=0021-9738 |pmid=11390428 |doi=10.1172/JCI12159 |pmc=209323 |язык=en |тип=journal |автор=Zhang, J; Salcedo T W., Wan X., Ullrich S., Hu B., Gregorio T., Feng P., Qi S., Chen H., Cho Y H., Li Y., Moore P A., Wu J. |месяц=6 |год=[[2001]]}}&lt;/ref&gt;&lt;ref name=pmid10318773&gt;{{статья |заглавие=A newly identified member of tumor necrosis factor receptor superfamily (TR6) suppresses LIGHT-mediated apoptosis |ссылка=https://archive.org/details/sim_journal-of-biological-chemistry_1999-05-14_274_20/page/13733 |издание=[[Journal of Biological Chemistry|J. Biol. Chem.]] |том=274 |номер=20 |страницы=13733—13736 |место=UNITED STATES |issn=0021-9258 |pmid=10318773 |doi=10.1074/jbc.274.20.13733 |язык=en |тип=journal |автор=Yu, K Y; Kwon B., Ni J., Zhai Y., Ebner R., Kwon B S. |месяц=5 |год=[[1999]]}}&lt;/ref&gt; [[TNFRSF6B]],&lt;ref name=pmid11390428/&gt;&lt;ref name=pmid10318773/&gt;&lt;ref name=pmid11994433&gt;{{статья |заглавие=Modulation of dendritic cell differentiation and maturation by decoy receptor 3 |ссылка=https://archive.org/details/sim_journal-of-immunology_2002-05-15_168_10/page/4846 |издание=[[Journal of Immunology|J. Immunol.]] |том=168 |номер=10 |страницы=4846—4853 |место=United States |issn=0022-1767 |pmid=11994433 |язык=en |тип=journal |автор=Hsu, Tsui-Ling; Chang Yung-Chi, Chen Siu-Ju, Liu Yong-Jun, Chiu Allen W., Chio Chung-Ching, Chen Lieping, Hsieh Shie-Liang |месяц=5 |год=[[2002]]}}&lt;/ref&gt; и сигнальными белками [[BIRC2]],&lt;ref name=pmid12571250&gt;{{статья |заглавие=Endogenous association of TRAF2, TRAF3, cIAP1, and Smac with lymphotoxin beta receptor reveals a novel mechanism of apoptosis |ссылка=https://archive.org/details/sim_journal-of-biological-chemistry_2003-04-18_278_16/page/14363 |издание=[[Journal of Biological Chemistry|J. Biol. Chem.]] |том=278 |номер=16 |страницы=14363—14369 |место=United States |issn=0021-9258 |pmid=12571250 |doi=10.1074/jbc.M208672200 |язык=en |тип=journal |автор=Kuai, Jun; Nickbarg Elliott, Wooters Joe, Qiu Yongchang, Wang Jack, Lin Lih-Ling |месяц=4 |год=[[2003]]}}&lt;/ref&gt; [[TRAF2]]&lt;ref name=pmid12571250/&gt; и [[TRAF3]].&lt;ref name=pmid12571250/&gt;
+
+== Роль в астме ==
+''TNFSF14'' играет роль в индуцировании фиброза и гиперплазии гладкомышечных клеток при [[Бронхиальная астма|бронхиальной астме]].&lt;ref&gt;{{статья |заглавие=The tumor necrosis factor family member LIGHT is a target for asthmatic airway remodeling |издание=[[Nature Medicine|Nat. Med.]] |том=17 |номер=5 |страницы=596—603 |pmid=21499267 |pmc=3097134 |doi=10.1038/nm.2356 |язык=en |тип=journal |автор=Doherty T.A., Soroosh P., Khorram N., et al. |месяц=5 |год=2011}}&lt;/ref&gt;
+
+== См. также ==
+* [[Фактор некроза опухоли]]
+* [[Кластер дифференцировки]]
+
+== Примечания ==
+{{примечания}}
+
+== Литература ==
+*{{статья |заглавие=LIGHT, a new member of the TNF superfamily |издание=J. Biol. Regul. Homeost. Agents |том=16 |номер=3 |страницы=206—210 |pmid=12456019 |язык=en |автор=Yang D., Zhai Y., Zhang M. |год=2003 }}
+*{{статья |заглавие=[The HIV nef and the Kaposi-sarcoma-associated virus K3/K5 proteins: &quot;parasites&quot;of the endocytosis pathway] |издание=Med Sci (Paris) |том=19 |номер=1 |страницы=100—106 |pmid=12836198 |doi=10.1051/medsci/2003191100 |язык=en |тип=journal |автор=Bénichou S., Benmerah A. |год=2003}}
+
+{{Кластеры дифференцировки}}
+
+[[Категория:Мембранные белки]]
+[[Категория:Кластеры дифференцировки]]
+[[Категория:Цитокины]]</text>
+      <sha1>1ylcht9lr17z5f7zmva5mip30gj94vz</sha1>
+    </revision>
+  </page>
+</mediawiki>

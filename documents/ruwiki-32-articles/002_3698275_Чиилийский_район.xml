@@ -1,0 +1,177 @@
+<mediawiki xmlns="http://www.mediawiki.org/xml/export-0.11/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.mediawiki.org/xml/export-0.11/ http://www.mediawiki.org/xml/export-0.11.xsd" version="0.11" xml:lang="ru">
+  <siteinfo>
+    <sitename>Википедия</sitename>
+    <dbname>ruwiki</dbname>
+    <base>https://ru.wikipedia.org/wiki/%D0%97%D0%B0%D0%B3%D0%BB%D0%B0%D0%B2%D0%BD%D0%B0%D1%8F_%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0</base>
+    <generator>MediaWiki 1.48.0-wmf.6</generator>
+    <case>first-letter</case>
+    <namespaces>
+      <namespace key="-2" case="first-letter">Медиа</namespace>
+      <namespace key="-1" case="first-letter">Служебная</namespace>
+      <namespace key="0" case="first-letter" />
+      <namespace key="1" case="first-letter">Обсуждение</namespace>
+      <namespace key="2" case="first-letter">Участник</namespace>
+      <namespace key="3" case="first-letter">Обсуждение участника</namespace>
+      <namespace key="4" case="first-letter">Википедия</namespace>
+      <namespace key="5" case="first-letter">Обсуждение Википедии</namespace>
+      <namespace key="6" case="first-letter">Файл</namespace>
+      <namespace key="7" case="first-letter">Обсуждение файла</namespace>
+      <namespace key="8" case="first-letter">MediaWiki</namespace>
+      <namespace key="9" case="first-letter">Обсуждение MediaWiki</namespace>
+      <namespace key="10" case="first-letter">Шаблон</namespace>
+      <namespace key="11" case="first-letter">Обсуждение шаблона</namespace>
+      <namespace key="12" case="first-letter">Справка</namespace>
+      <namespace key="13" case="first-letter">Обсуждение справки</namespace>
+      <namespace key="14" case="first-letter">Категория</namespace>
+      <namespace key="15" case="first-letter">Обсуждение категории</namespace>
+      <namespace key="100" case="first-letter">Портал</namespace>
+      <namespace key="101" case="first-letter">Обсуждение портала</namespace>
+      <namespace key="102" case="first-letter">Инкубатор</namespace>
+      <namespace key="103" case="first-letter">Обсуждение Инкубатора</namespace>
+      <namespace key="104" case="first-letter">Проект</namespace>
+      <namespace key="105" case="first-letter">Обсуждение проекта</namespace>
+      <namespace key="106" case="first-letter">Арбитраж</namespace>
+      <namespace key="107" case="first-letter">Обсуждение арбитража</namespace>
+      <namespace key="710" case="first-letter">TimedText</namespace>
+      <namespace key="711" case="first-letter">TimedText talk</namespace>
+      <namespace key="828" case="first-letter">Модуль</namespace>
+      <namespace key="829" case="first-letter">Обсуждение модуля</namespace>
+      <namespace key="1728" case="first-letter">Event</namespace>
+      <namespace key="1729" case="first-letter">Event talk</namespace>
+    </namespaces>
+  </siteinfo>
+    <page>
+    <title>Чиилийский район</title>
+    <ns>0</ns>
+    <id>3698275</id>
+    <revision>
+      <id>155340729</id>
+      <parentid>155340726</parentid>
+      <timestamp>2026-09-29T06:08:32Z</timestamp>
+      <contributor>
+        <username>EyeBot</username>
+        <id>3572186</id>
+      </contributor>
+      <minor />
+      <comment>автоматическая отмена правки участника [[special:contribs/~2026-52323-44|~2026-52323-44]] - R:6B ORES: 0.7894</comment>
+      <origin>153088689</origin>
+      <model>wikitext</model>
+      <format>text/x-wiki</format>
+      <text bytes="11535" sha1="lq270yy2wsr44987ugl9m67r1uyjhsr" xml:space="preserve">{{Административная единица
+| Цвет1 = {{цвет|Казахстан}}
+| Русское название = Шиелийский район
+| Оригинальное название = {{lang-kk|Шиелі ауданы}}
+| Герб = 
+| Флаг = 
+| Страна = Казахстан
+| lat_dir = N
+| lat_deg = 44
+| lat_min = 10
+| lat_sec = 12
+| lon_dir = E
+| lon_deg = 66
+| lon_min = 18
+| lon_sec = 00
+| уровень = 2
+| Статус = [[Район]]
+| Входит в = [[Кызылординская область]]
+| Включает = 
+| Столица = [[Шиели (Кызылординская область)|Шиели]]
+| Дата = 
+| Глава = Нуржан Ахатов&lt;ref&gt;{{Cite web|url=https://kapital.kz/naznacheniya/107367/naznachen-akim-shiyeliyskogo-rayona-kyzylordinskoy-oblasti.html|title=Назначен аким Шиелийского района Кызылординской области|date=2022-07-16|access-date=2022-07-18|archive-date=2022-07-19|archive-url=https://web.archive.org/web/20220719183418/https://kapital.kz/naznacheniya/107367/naznachen-akim-shiyeliyskogo-rayona-kyzylordinskoy-oblasti.html|url-status=live}}&lt;/ref&gt;
+| Название главы = Аким района
+| Население = {{Formatnum:82399}}&lt;ref name=&quot;Stat&quot;&gt;{{cite web|url=http://stat.gov.kz/api/getFile/?docId=ESTAT305821|title=Численность населения Республики Казахстан по полу в разрезе областей, городов, районов, районных центров и поселков на начало 2019 года|publisher=Комитет по статистике Министерства национальной экономики Республики Казахстан|accessdate=2019-10-11|archive-date=2020-06-13|archive-url=https://web.archive.org/web/20200613081608/http://stat.gov.kz/api/getFile/?docId=ESTAT305821|url-status=dead}}&lt;/ref&gt;
+| Год переписи = 2019
+| Процент от населения = 
+| Место по населению = 3
+| Плотность = 
+| Место по плотности = 
+| Национальный состав = [[казахи]] 96,70 %&lt;br /&gt;[[русские]] (2,05 %)&lt;br /&gt;[[корейцы]] (0,84 %) &lt;br /&gt;другие (0,42 %)&lt;ref name=&quot;Stat2019&quot;&gt;{{cite web|url=http://stat.gov.kz/api/getFile/?docId=ESTAT306055|title=Численность населения Республики Казахстан по отдельным этносам на начало 2019 года|publisher=Комитет по статистике Министерства национальной экономики Республики Казахстан|accessdate=2019-10-11|archive-date=2020-06-04|archive-url=https://web.archive.org/web/20200604223615/https://stat.gov.kz/api/getFile/?docId=ESTAT306055|url-status=dead}}&lt;/ref&gt;
+| Конфессиональный состав = 
+| Площадь = 34,3 тыс.
+| Процент от площади = 
+| Место по площади = 
+| Максимальная высота = 
+| Средняя высота = 
+| Минимальная высота = 
+| Широта = 
+| Долгота = 
+| Карта = Shieli_District_Kazakhstan.png
+| Размер карты = 
+| Карта административной единицы = 
+| Часовой пояс = [[UTC+5]]
+| Аббревиатура = 
+| Телефонный код = 8-72432
+| Почтовые индексы = 
+| Интернет-домен = 
+| Сайт = shieli.gov.kz
+}}
+
+'''Чиилийский район'''&lt;ref name=&quot;stat&quot;&gt;{{cite web|url=http://www.stat.kz/p_perepis/DocLib1/Население%20рус%201%20том.pdf|title=Итоги Национальной переписи населения Республики Казахстан 2009 года|publisher=Агентство Республики Казахстан по статистике|archive-url=https://web.archive.org/web/20130513004943/http://www.stat.kz/p_perepis/DocLib1/Население%20рус%201%20том.pdf|archive-date=2013-05-13}}&lt;/ref&gt;&lt;ref&gt;{{cite web|url=http://www.stat.kz/klassifikacii/DocLib/государственные/katonew1.xls|title=База КАТО|publisher=Агентство Республики Казахстан по статистике|archive-url=https://web.archive.org/web/20130927150729/http://www.stat.kz/klassifikacii/DocLib/государственные/katonew1.xls|archive-date=2013-09-27}}&lt;/ref&gt; ('''Шиелийский район''') ({{Lang-kk|Шиелі ауданы}}) — административная единица, район в составе [[Кызылординская область|Кызылординской области]] [[Казахстан]]а. Шиелийский район был образован в сентябре 1928 года по указу Президиума Верховного Совета Казахской ССР. Общая площадь района – 3 426 915 га.
+
+Население — 82 399 человек (2019).
+
+Районный центр — посёлок [[Шиели (Кызылординская область)|Шиели]].
+
+Шиелийский район расположен в среднем течении древней реки Сырдарьи. В восточной стороне находятся известные всем древние города Сыганак, Бестам, в южной стороне простираются древние горы Каратау. Далее река Сарысу, берущая свое начало в Арке и Теликуль – свидетель многих исторических событий. Западная часть района соприкасается с областным центром, а северная часть с Кызылкумом, знаменитой своими ветрами.
+
+== Административное деление ==
+Региональное административное разделение: 1 поселок и 22 аульных округа.
+
+# [[Шиелийский сельский округ]]
+# [[Акмаянский сельский округ]]
+# [[Актоганский сельский округ]]
+# [[Алмалинский сельский округ (Кызылординская область)|Алмалинский сельский округ]]
+# [[Байгекумский сельский округ]]
+# [[Бестамский сельский округ]]
+# [[Гигантский сельский округ]]
+# [[Жанатурмысский сельский округ]]
+# [[Енбекшинский сельский округ (Кызылординская область)|Енбекшинский сельский округ]]
+# [[Жиделиарыкский сельский округ]]
+# [[Жолекский сельский округ]]
+# [[Жуантобинский сельский округ]]
+# [[Иркольский сельский округ]]
+# [[Каргалинский сельский округ]]
+# [[Керделинский сельский округ]]
+# [[Когалинский сельский округ (Кызылординская область)|Когалинский сельский округ]]
+# [[Майлытогайский сельский округ]]
+# [[Сулутюбинский сельский округ]]
+# [[Талаптанский сельский округ]]
+# [[Тартогайский сельский округ]]
+# [[Теликольский сельский округ]]
+# [[Тонкерисский сельский округ]]
+# [[Ортакшылский сельский округ]]
+
+=== Упразднённые населённые пункты ===
+* [[Кирпичный завод (Кызылординская область)|Кирпичный завод]] — упразднённый населённый пункт в Чиилийском районе Кызылординской области Казахстана. Входил в состав Тартогайского сельского округа. Исключён из учётных данных в 2024 году.
+* [[Разъезд 16]] — упразднённый разъезд в Чиилийском районе Кызылординской области Казахстана. Входил в состав Сулутюбинского сельского округа. Исключен из учётных данных в 2024 году.
+* [[Разъезд 18 (Кызылординская область)|Разъезд 18]] — упразднённый разъезд в Чиилийском районе Кызылординской области Казахстана. Входил в состав Тартогайского сельского округа. Исключен из учётных данных в 2024 году.
+* [[Разъезд 19 (Кызылординская область)|Разъезд 19]] — упразднённый разъезд в Чиилийском районе Кызылординской области Казахстана. Входил в состав Талаптанского сельского округа. Упразднен в 2018 г.
+* [[Разъезд 20]] — упразднённый разъезд в Чиилийском районе Кызылординской области Казахстана. Входил в состав Алмалинского сельского округа. Исключен из учётных данных в 2024 году.
+* [[Ферма 2 (Кызылординская область)|Ферма 2]] — упразднённый населённый пункт в Чиилийском районе Кызылординской области Казахстана. Входил в состав Тартогайского сельского округа. Код КАТО — 435261500[1]. Исключен из учётных данных в 2024 году&lt;ref&gt;{{cite web |author =  |url = https://adilet.zan.kz/rus/docs/V24L0856111 |title = О некоторых вопросах административно-территориального устройства Кызылординской области |lang = ru |website = adilet.zan.kz |date =  |access-date = 2024-11-12 |url-status = live |archive-url = https://web.archive.org/web/20241112064228/https://adilet.zan.kz/rus/docs/V24L0856111 |archive-date = 2024-11-12 }}&lt;/ref&gt;.
+
+== Достопримечательности ==
+В устье реки [[Сарысу]], рядом с озёрами Сыныртек и Таликоль находится [[Беленана]], развалины [[Хан (титул)|ханского]] дворца [[Половцы|кыпчакского]] периода&lt;ref&gt;{{Из КНЭ|1|393|Беленана}}&lt;/ref&gt;.
+== Уроженцы ==
+* [[Будабай Кабылулы]]
+* Асқар Жумадилдаев 
+* Нартай Бекежанов
+
+== Ссылки ==
+Официальный веб-ресурс акимата Шиелийского района:
+* [http://www.shieli.gov.kz www.shieli.gov.kz]
+
+== Примечания ==
+{{примечания}}
+
+{{ate-stub}}
+{{нет источников|дата=2021-12-11}}
+
+{{НП Чиилийского района}}
+{{Кызылординская область}}
+
+[[Категория:Чиилийский район|*]]</text>
+      <sha1>lq270yy2wsr44987ugl9m67r1uyjhsr</sha1>
+    </revision>
+  </page>
+</mediawiki>
