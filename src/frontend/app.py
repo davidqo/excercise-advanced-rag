@@ -1,4 +1,3 @@
-import asyncio
 import json
 import time
 import uuid
@@ -21,7 +20,6 @@ def load_config() -> dict[str, Any]:
 
 frontend_cfg = load_config()
 BOT_API_URL = frontend_cfg["bot"]["service_url"]
-RAG_API_URL = frontend_cfg["rag"]["service_url"]
 HTTP_TIMEOUT = float(frontend_cfg["http"]["timeout"])
 
 
@@ -80,39 +78,12 @@ async def send_settings() -> None:
     ).send()
 
 
-async def post_json(url: str, payload: dict[str, Any]) -> dict[str, Any] | list[Any]:
-    async with httpx.AsyncClient(timeout=HTTP_TIMEOUT) as client:
-        response = await client.post(url, json=payload)
-        response.raise_for_status()
-        return response.json()
-
-
 def get_bot_session_id() -> str:
     session_id = cl.user_session.get("bot_session_id")
     if not session_id:
         session_id = cl.user_session.get("id") or str(uuid.uuid4())
         cl.user_session.set("bot_session_id", session_id)
     return str(session_id)
-
-
-async def ask_bot(question: str, session_id: str) -> dict[str, Any]:
-    data = await post_json(
-        BOT_API_URL,
-        {
-            "question": question,
-            "session_id": session_id,
-        },
-    )
-    if not isinstance(data, dict):
-        raise ValueError("Bot API returned an unexpected response")
-    return data
-
-
-async def fetch_sources(question: str, k: int) -> list[dict[str, Any]]:
-    data = await post_json(RAG_API_URL, {"text": question, "k": k})
-    if not isinstance(data, list):
-        return []
-    return [item for item in data if isinstance(item, dict)]
 
 
 def normalize_sources(raw_sources: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -150,13 +121,70 @@ def append_history(role: str, content: str) -> list[dict[str, str]]:
     return history
 
 
+async def stream_answer(
+    question: str,
+    session_id: str,
+    k: int,
+    message: cl.Message,
+) -> tuple[list[dict[str, Any]], bool, str | None]:
+    """Один запрос к bot_service с потоковым чтением SSE.
+
+    Токены ответа LLM сразу пишутся в `message`, источники собираются из
+    события `sources`. Возвращает (sources, has_context, error).
+    """
+    sources: list[dict[str, Any]] = []
+    has_context = False
+    error: str | None = None
+
+    async def handle_event(event: str | None, data_lines: list[str]) -> None:
+        nonlocal sources, has_context, error
+        if not event or not data_lines:
+            return
+        data = json.loads("\n".join(data_lines))
+        if event == "sources":
+            has_context = bool(data.get("has_context"))
+            sources = normalize_sources(data.get("sources") or [])
+        elif event == "token":
+            await message.stream_token(data.get("text", ""))
+        elif event == "error":
+            error = str(data.get("message") or "stream error")
+
+    payload = {"question": question, "session_id": session_id, "k": k}
+    async with httpx.AsyncClient(timeout=HTTP_TIMEOUT) as client:
+        async with client.stream(
+            "POST",
+            BOT_API_URL,
+            json=payload,
+            headers={"Accept": "text/event-stream"},
+        ) as response:
+            response.raise_for_status()
+            event: str | None = None
+            data_lines: list[str] = []
+            async for line in response.aiter_lines():
+                if line == "":
+                    await handle_event(event, data_lines)
+                    event, data_lines = None, []
+                    continue
+                if line.startswith("event:"):
+                    event = line[len("event:") :].strip()
+                elif line.startswith("data:"):
+                    data_lines.append(line[len("data:") :].strip())
+            # Финальный фрейм на случай, если поток закончился без пустой строки.
+            await handle_event(event, data_lines)
+
+    return sources, has_context, error
+
+
 @cl.on_chat_start
 async def on_chat_start() -> None:
     cl.user_session.set("history", [])
     cl.user_session.set("settings", default_settings())
     await send_settings()
     await cl.Message(
-        content="Ask a question. I will call the existing bot API and show RAG details when enabled."
+        content=(
+            "Ask a question. The bot streams its answer and the RAG sources "
+            "in a single request."
+        )
     ).send()
 
 
@@ -180,19 +208,34 @@ async def on_message(message: cl.Message) -> None:
     session_id = get_bot_session_id()
     append_history("user", question)
 
+    answer_message = cl.Message(content="")
+    await answer_message.send()
+
     started = time.perf_counter()
     async with cl.Step(name="Calling bot_service", type="tool") as step:
         step.input = question
-        bot_task = ask_bot(question, session_id)
-        source_task = fetch_sources(question, int(settings["rag_k"]))
-        bot_response, raw_sources = await asyncio.gather(bot_task, source_task)
+        try:
+            sources, has_context, error = await stream_answer(
+                question,
+                session_id,
+                int(settings["rag_k"]),
+                answer_message,
+            )
+        except Exception as exc:  # network / HTTP / parse errors
+            sources, has_context, error = [], False, str(exc)
         elapsed_ms = round((time.perf_counter() - started) * 1000)
-        step.output = f"Received answer and {len(raw_sources)} source documents in {elapsed_ms} ms."
+        step.output = (
+            f"Streamed answer with {len(sources)} source(s) in {elapsed_ms} ms."
+        )
 
-    answer = str(bot_response.get("answer") or "The bot returned an empty answer.")
-    has_context = bool(bot_response.get("has_context"))
-    sources = normalize_sources(raw_sources)
-    history = append_history("assistant", answer)
+    if error:
+        answer_message.content = (
+            f"{answer_message.content}\n\nError: {error}".strip()
+        )
+    if not answer_message.content:
+        answer_message.content = "The bot returned an empty answer."
+
+    history = append_history("assistant", answer_message.content)
 
     elements: list[cl.Element] = []
     if settings["show_stats"]:
@@ -229,4 +272,5 @@ async def on_message(message: cl.Message) -> None:
             )
         )
 
-    await cl.Message(content=answer, elements=elements).send()
+    answer_message.elements = elements
+    await answer_message.update()
