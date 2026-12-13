@@ -5,7 +5,10 @@
   },
   "chroma": {
     "collection_name": "rag_collection",
-    "persist_directory": "./chroma_data"
+    "persist_directory": "./chroma_data",
+    "collection_metadata": {
+      "hnsw:space": "cosine"
+    }
   },
   "embeddings": {
     "model_name": "deepvk/USER-bge-m3",
@@ -15,5 +18,13 @@
     "docs_dir": "./documents",
     "chunk_size": 500,
     "chunk_overlap": 50
+  },
+  "search": {
+    "fetch_k": 10,
+    "freshness": {
+      "decay": 0.5,
+      "scale_days": 30,
+      "offset_days": 0
+    }
   }
 }

@@ -1,5 +1,8 @@
 import os
 import json
+import math
+from datetime import date
+
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
 from langchain_chroma import Chroma
@@ -17,6 +20,26 @@ def load_config():
 
 cfg = load_config()
 
+# Параметры поиска: из векторной БД забираем больше кандидатов, чем просит
+# клиент, чтобы после переранжирования по свежести вернуть лучшие из них.
+search_cfg = cfg.get("search", {})
+FETCH_K = max(1, int(search_cfg.get("fetch_k", 10)))
+
+freshness_cfg = search_cfg.get("freshness", {})
+DECAY = float(freshness_cfg.get("decay", 0.5))
+SCALE_DAYS = float(freshness_cfg.get("scale_days", 30))
+OFFSET_DAYS = float(freshness_cfg.get("offset_days", 0))
+if not 0 < DECAY < 1:
+    DECAY = 0.5
+if SCALE_DAYS <= 0:
+    SCALE_DAYS = 30.0
+if OFFSET_DAYS < 0:
+    OFFSET_DAYS = 0.0
+
+# λ для формулы exp decay: S = exp(λ * max(0, |value - origin| - offset)).
+# На расстоянии offset + scale_days оценка равна decay (как в Elasticsearch).
+DECAY_LAMBDA = math.log(DECAY) / SCALE_DAYS
+
 embedding_cache_dir = os.path.abspath(
     cfg["embeddings"].get("cache_dir", "./.cache/huggingface")
 )
@@ -30,25 +53,80 @@ embeddings = HuggingFaceEmbeddings(
 vector_store = Chroma(
     collection_name=cfg["chroma"]["collection_name"],
     embedding_function=embeddings,
-    persist_directory=cfg["chroma"]["persist_directory"]
+    persist_directory=cfg["chroma"]["persist_directory"],
+    collection_metadata=cfg["chroma"].get("collection_metadata"),
 )
 
 class QueryRequest(BaseModel):
     text: str
     k: int = 3
 
+
+def _parse_document_date(value: str | None) -> date | None:
+    """Дата документа из метаданных парсера (ISO-формат YYYY-MM-DD)."""
+    if not value:
+        return None
+    try:
+        return date.fromisoformat(str(value)[:10])
+    except ValueError:
+        return None
+
+
+def _exp_decay_score(age_days: float) -> float:
+    """Свежесть документа: S = exp(λ * max(0, |value - origin| - offset)).
+
+    В пределах offset дней от самой свежей даты оценка равна 1.0, на
+    расстоянии offset + scale_days — decay, дальше экспоненциально убывает.
+    """
+    return math.exp(DECAY_LAMBDA * max(0.0, abs(age_days) - OFFSET_DAYS))
+
+
+def _rank_documents(docs_with_scores: list[tuple], k: int) -> list[dict]:
+    """Переранжирует кандидатов по свежести и возвращает top-k.
+
+    origin — дата самого свежего документа среди кандидатов, |value - origin|
+    — возраст документа в днях. Итоговая оценка — семантическая релевантность,
+    умноженная на оценку свежести (аналог function_score в Elasticsearch).
+    """
+    dates = [
+        doc_date
+        for doc, _ in docs_with_scores
+        if (doc_date := _parse_document_date(doc.metadata.get("date"))) is not None
+    ]
+    origin = max(dates) if dates else None
+
+    ranked: list[tuple] = []
+    for doc, relevance in docs_with_scores:
+        doc_date = _parse_document_date(doc.metadata.get("date"))
+        if origin is None or doc_date is None:
+            decay_score = 1.0  # без даты затухание не применяем
+        else:
+            decay_score = _exp_decay_score((origin - doc_date).days)
+        ranked.append((doc, relevance, decay_score, relevance * decay_score))
+
+    ranked.sort(key=lambda item: item[3], reverse=True)
+    
+    return [
+        {
+            "content": doc.page_content,
+            "metadata": doc.metadata,
+            "score": score,
+            "relevance_score": relevance,
+            "decay_score": decay_score,
+        }
+        for doc, relevance, decay_score, score in ranked[:k]
+    ]
+
+
 @app.post("/search")
 async def search_context(request: QueryRequest):
     try:
-        docs_with_scores = vector_store.similarity_search_with_score(request.text, k=request.k)
-        return [
-            {
-                "content": doc.page_content,
-                "metadata": doc.metadata,
-                "score": score,
-            }
-            for doc, score in docs_with_scores
-        ]
+        # relevance score: 0 — нерелевантно, 1 — максимально похоже
+        # (для косинусной метрики коллекции это косинусное сходство).
+        candidates = vector_store.similarity_search_with_relevance_scores(
+            request.text, k=FETCH_K
+        )
+        return _rank_documents(candidates, request.k)
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 

@@ -16,6 +16,10 @@ print(f"[LOG] Папка, где лежит сам скрипт index_cli.py: {S
 print(f"[LOG] Абсолютный путь к искомому config.json: {CONFIG_PATH}")
 
 def main():
+    # Флаг переиндексации: удаляет старую коллекцию, чтобы применить
+    # актуальную конфигурацию (например, hnsw:space) из config.json.
+    recreate = "--recreate" in sys.argv[1:]
+
     # 2. Проверяем конфиг
     if not os.path.exists(CONFIG_PATH):
         print(f"❌ [ERROR] Файл конфигурации не найден по пути: {CONFIG_PATH}")
@@ -77,11 +81,17 @@ def main():
         cache_folder=embedding_cache_dir,
     )
     
+    collection_metadata = cfg["chroma"].get("collection_metadata")
     vector_store = Chroma(
         collection_name=cfg["chroma"]["collection_name"],
         embedding_function=embeddings,
-        persist_directory=persist_dir
+        persist_directory=persist_dir,
+        collection_metadata=collection_metadata,
     )
+    print(f"[LOG] Метаданные коллекции (метрика расстояния): {collection_metadata or 'по умолчанию (l2)'}")
+    if recreate:
+        print("-> Флаг --recreate: удаляю старую коллекцию и создаю её заново с конфигурацией из config.json...")
+        vector_store.reset_collection()
 
     text_splitter = RecursiveCharacterTextSplitter(
         chunk_size=cfg["indexer"]["chunk_size"], 
