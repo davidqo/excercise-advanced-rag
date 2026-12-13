@@ -26,13 +26,18 @@ search_cfg = cfg.get("search", {})
 FETCH_K = max(1, int(search_cfg.get("fetch_k", 10)))
 
 freshness_cfg = search_cfg.get("freshness", {})
+# origin: "collection" — дата самого свежего документа во всей коллекции
+# (фиксированная точка отсчёта), "candidates" — среди полученной выборки.
+ORIGIN_MODE = str(freshness_cfg.get("origin", "collection")).lower()
+if ORIGIN_MODE not in {"collection", "candidates"}:
+    ORIGIN_MODE = "collection"
 DECAY = float(freshness_cfg.get("decay", 0.5))
-SCALE_DAYS = float(freshness_cfg.get("scale_days", 30))
+SCALE_DAYS = float(freshness_cfg.get("scale_days", 3650))
 OFFSET_DAYS = float(freshness_cfg.get("offset_days", 0))
 if not 0 < DECAY < 1:
     DECAY = 0.5
 if SCALE_DAYS <= 0:
-    SCALE_DAYS = 30.0
+    SCALE_DAYS = 3650.0
 if OFFSET_DAYS < 0:
     OFFSET_DAYS = 0.0
 
@@ -81,19 +86,44 @@ def _exp_decay_score(age_days: float) -> float:
     return math.exp(DECAY_LAMBDA * max(0.0, abs(age_days) - OFFSET_DAYS))
 
 
-def _rank_documents(docs_with_scores: list[tuple], k: int) -> list[dict]:
-    """Переранжирует кандидатов по свежести и возвращает top-k.
-
-    origin — дата самого свежего документа среди кандидатов, |value - origin|
-    — возраст документа в днях. Итоговая оценка — семантическая релевантность,
-    умноженная на оценку свежести (аналог function_score в Elasticsearch).
-    """
+def _max_metadata_date(vector_store: Chroma) -> date | None:
+    """Самая свежая дата среди всех документов коллекции (origin)."""
+    try:
+        records = vector_store.get(include=["metadatas"])
+    except Exception:
+        return None
     dates = [
         doc_date
-        for doc, _ in docs_with_scores
-        if (doc_date := _parse_document_date(doc.metadata.get("date"))) is not None
+        for meta in records.get("metadatas") or []
+        if meta and (doc_date := _parse_document_date(meta.get("date"))) is not None
     ]
-    origin = max(dates) if dates else None
+    return max(dates) if dates else None
+
+
+ORIGIN_DATE = _max_metadata_date(vector_store) if ORIGIN_MODE == "collection" else None
+print(
+    f"[LOG] origin ({ORIGIN_MODE}): "
+    f"{ORIGIN_DATE.isoformat() if ORIGIN_DATE else 'дат в коллекции нет'}"
+)
+
+
+def _rank_documents(
+    docs_with_scores: list[tuple], k: int, origin: date | None = None
+) -> list[dict]:
+    """Переранжирует кандидатов по свежести и возвращает top-k.
+
+    origin — дата самого свежего документа (по умолчанию берётся из коллекции,
+    иначе — среди кандидатов), |value - origin| — возраст документа в днях.
+    Итоговая оценка — семантическая релевантность, умноженная на оценку
+    свежести (аналог function_score в Elasticsearch).
+    """
+    if origin is None:
+        dates = [
+            doc_date
+            for doc, _ in docs_with_scores
+            if (doc_date := _parse_document_date(doc.metadata.get("date"))) is not None
+        ]
+        origin = max(dates) if dates else None
 
     ranked: list[tuple] = []
     for doc, relevance in docs_with_scores:
@@ -126,7 +156,7 @@ async def search_context(request: QueryRequest):
         candidates = vector_store.similarity_search_with_relevance_scores(
             request.text, k=FETCH_K
         )
-        return _rank_documents(candidates, request.k)
+        return _rank_documents(candidates, request.k, ORIGIN_DATE)
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 

@@ -17,13 +17,15 @@
   "indexer": {
     "docs_dir": "./documents",
     "chunk_size": 500,
-    "chunk_overlap": 50
+    "chunk_overlap": 50,
+    "min_chunk_chars": 30
   },
   "search": {
     "fetch_k": 10,
     "freshness": {
-      "decay": 0.5,
-      "scale_days": 30,
+      "origin": "collection",
+      "decay": 0.7,
+      "scale_days": 182,
       "offset_days": 0
     }
   }

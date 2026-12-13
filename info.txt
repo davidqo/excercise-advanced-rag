@@ -1,0 +1,150 @@
+СОСТОЯНИЕ ПРОЕКТА excercise-advanced-rag (на 2026-12-13)
+==========================================================
+
+1. АРХИТЕКТУРА
+--------------
+RAG-демо из трёх микросервисов (docker compose, network_mode: host, working_dir /app):
+- search-api   : FastAPI, 127.0.0.1:8080, src/rag/search_service.py  (векторный поиск в Chroma)
+- bot-api      : FastAPI + LangChain + ChatOllama, 127.0.0.1:8081, src/bot/bot_service.py (SSE-ответ)
+- frontend     : Chainlit, 127.0.0.1:8000, src/frontend/app.py (UI)
+Поток: Chainlit UI -> bot /ask -> RAG /search -> Chroma -> ответ LLM (SSE: token/sources/done).
+Индексатор запускается локально (не в Docker): index_documents.sh -> src/rag/index_cli.py,
+использует .venv и модель эмбеддингов deepvk/USER-bge-m3 (кеш ./.cache/huggingface, ~1.4 ГБ).
+
+Docker: код копируется в образ (COPY в Dockerfile), из compose монтируются только
+config.json, ./chroma_data и ./.cache/huggingface. Изменение .py требует пересборки
+образа (слой pip install кешируется, пересборка ~2 сек), изменения config.json — только
+перезапуска контейнера.
+
+2. ДОКУМЕНТЫ И ПАРСЕР (src/rag/document_parser.py)
+--------------------------------------------------
+documents/: 50 PDF (lenta-50-articles, 1914 и 1999) + 32 XML (ruwiki-32-articles).
+Парсер даёт "секции" (Document) без ограничения размера:
+- PDF   : 1 страница = 1 Document, header = первая строка, page в метаданных;
+          дата: имя файла -> creationDate/modDate PDF -> mtime файла.
+- HTML  : секции по h1-h4, в секцию идут p/li; header = заголовок.
+- XML (MediaWiki): нарезка внутри <page> по вики-заголовкам "== ... ==",
+          header = название секции, дата из <timestamp>.
+          ВАЖНО: markdown-детектор "# ..." для XML не используется (в MediaWiki "#" — список).
+- TXT   : секции по заголовкам markdown "# ..." и вики "== ... ==".
+Метаданные секции: source (имя файла), path, date (ISO YYYY-MM-DD), header,
+document_type (pdf/xml/html/txt), page (для PDF).
+Фильтры содержательности:
+- _split_sections() отбрасывает секции без тела;
+- has_meaningful_content(text, min_chars) — буквы/цифры без разметки/пунктуации >= min_chars;
+- is_meaningful_chunk(chunk, min_chars) — дополнительно отбрасывает чанк, который является
+  ровно заголовком своей секции (заголовок остаётся в metadata["header"]).
+
+3. ЧАНКИНГ И ИНДЕКСАЦИЯ (src/rag/index_cli.py)
+----------------------------------------------
+Два уровня:
+1) парсер -> 197 секций;
+2) RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=50).split_documents()
+   -> 856 чанков (границы секций не пересекаются, метаданные копируются в каждый чанк);
+3) фильтр is_meaningful_chunk(min_chunk_chars=30) -> отброшено 24 пустых (заголовки-огрызки,
+   шаблоны вида {{список однофамильцев}}) -> в Chroma добавлено 832 чанка.
+
+Команды:
+  bash ./index_documents.sh --recreate   # удалить коллекцию и переиндексировать
+  bash ./index_documents.sh              # добавить поверх (без чистки, могут быть дубли)
+Флаг --recreate делает vector_store.reset_collection(), чтобы применить конфигурацию
+коллекции (метрику) из config.json.
+
+Текущее состояние Chroma (./chroma_data, collection "rag_collection"):
+- метрика: cosine ({'hnsw': {'space': 'cosine', ...}, metadata {'hnsw:space': 'cosine'}});
+- чанков: 832, документов-секций: 197;
+- чанков без date: 0; уникальных дат: 38; диапазон 1914-09-16 .. 2026-11-24
+  (XML — даты ревизий из дампа, PDF — даты из имён файлов 1914/1999).
+
+4. КОНФИГ src/rag/config.json (текущий)
+---------------------------------------
+{
+  "server":   {"host": "127.0.0.1", "port": 8080},
+  "chroma":   {"collection_name": "rag_collection",
+               "persist_directory": "./chroma_data",
+               "collection_metadata": {"hnsw:space": "cosine"}},
+  "embeddings": {"model_name": "deepvk/USER-bge-m3",
+                 "cache_dir": "./.cache/huggingface"},
+  "indexer":  {"docs_dir": "./documents", "chunk_size": 500,
+               "chunk_overlap": 50, "min_chunk_chars": 30},
+  "search":   {"fetch_k": 10,
+               "freshness": {"origin": "collection", "decay": 0.5,
+                             "scale_days": 3650, "offset_days": 0}}
+}
+
+5. ПОИСК (src/rag/search_service.py) — текущая логика
+-----------------------------------------------------
+POST /search, тело {"text": str, "k": int = 3}.
+1) Chroma открывается с collection_metadata (cosine); LangChain сам выбирает
+   cosine-relevance-функцию по фактической конфигурации коллекции.
+2) similarity_search_with_relevance_scores(query, k=FETCH_K): всегда забираем
+   fetch_k=10 кандидатов из конфига, а не k клиента. Relevance: 1 = похоже, 0 = нет
+   (для cosine это косинусное сходство, значения могут быть <0 при антикорреляции).
+3) Переранжирование по свежести (exp decay, как function_score в Elasticsearch):
+   S(doc) = exp(lambda * max(0, |age_days| - offset_days)), lambda = ln(decay)/scale_days.
+   age_days = origin - date(doc).
+   origin: режим "collection" — max(date) по ВСЕЙ коллекции, считается один раз при
+   старте сервиса (vector_store.get(include=["metadatas"]), сейчас 2026-11-24) и
+   пишется в лог: "[LOG] origin (collection): 2026-11-24".
+   Режим "candidates" — прежнее относительное поведение (max только по выборке).
+   Если даты нет — decay_score=1.0 (затухание не применяется).
+4) Итог: score = relevance_score * decay_score; сортировка по score desc; возврат top-k.
+Ответ: массив объектов
+  {"content": str, "metadata": {source,path,date,header,document_type[,page]},
+   "score": float, "relevance_score": float, "decay_score": float}.
+Бот использует поле "score"; лишние поля ему не мешают.
+
+Проверенные живые значения (scale_days=3650, origin=2026-11-24):
+  2026-09-10 -> decay 0.9859; 1999-09-02 -> 0.1513; 1914-09-16 -> 0.0004.
+Запрос "Что известно о пиратском кодексе?" возвращает секции 026_3698360_Пиратский_кодекс.xml
+с header ("Кодекс Генри Эвери" и т.д.), без чанков-заголовков.
+
+6. БОТ И ФРОНТ (не менялись в этой сессии)
+------------------------------------------
+bot_service: fetch_context() отправляет {"text": question, "k": k} в RAG_URL
+(src/bot/config.json -> http://127.0.0.1:8080/search), блоки контекста
+"[file_name, date]\n<content>", требует от LLM маркер <<<SOURCES_JSON>>> и JSON
+использованных источников; SSE-события: token, sources, error, done.
+frontend: настройки show_sources/show_stats/show_history/rag_k(1..5); score не отображает.
+
+7. ЭКСПЛУАТАЦИЯ: ВАЖНЫЕ ПОДВОДНЫЕ КАМНИ
+----------------------------------------
+- После переиндексации (особенно с --recreate) ОБЯЗАТЕЛЬНО перезапустить search-api:
+  сервис держит handle на удалённую коллекцию, иначе 500 "Collection [...] does not exist".
+  Быстро: docker compose restart search-api (код не менялся) или
+  docker compose up -d --build search-api (если менялся search_service.py).
+- origin считается при старте сервиса: после переиндексации/изменения дат нужен рестарт.
+- Пути: config.json ищется рядом со скриптом (SCRIPT_DIR), а persist_directory и cache_dir
+  берутся относительно CWD (локально — корень проекта, в Docker — /app). Запуск локального
+  сервиса не из корня приведёт к пустой/другой Chroma без явной ошибки.
+- similarity_search_with_relevance_scores — синхронный вызов внутри async-эндпоинта,
+  блокирует event loop (при одном воркере запросы сериализуются). Возможное лечение:
+  def-эндпоинт/run_in_executor.
+- В эндпоинте нет валидации k (бот ограничивает 1..10, сервис — нет); если k > fetch_k,
+  вернётся максимум fetch_k (10). Нет /health, CORS, auth, rate-limit, логирования запросов.
+- Дата XML — timestamp ревизии из дампа (2025-2026), а не дата публикации статьи;
+  PDF — дата из имени файла (1914/1999). Для корпуса 1914-2026 scale_days=3650 (10 лет);
+  при scale_days=30 всё старше ~3 месяцев обнулялось бы.
+- В Dockerfile код копируется (COPY), монтируется только config.json; правки .py требуют
+  пересборки образа, правки config.json — только рестарта.
+
+8. ТЕКУЩИЙ GIT
+--------------
+HEAD: "Ранжирование документов по дате" (1991471).
+Незакоммиченные изменения: src/rag/config.json, src/rag/document_parser.py,
+src/rag/index_cli.py, src/rag/search_service.py.
+
+9. ЧТО ПРОВЕРЕНО
+----------------
+- py_compile всех трёх модулей — OK.
+- Юнит-проверки decay: age=0 -> 1.0; age=scale_days -> decay; age=10*scale -> ~0.
+- Коллекция: 832 чанка, cosine, 0 чанков без date, 38 дат.
+- Живой сервис после пересборки: [LOG] origin (collection): 2026-11-24; POST /search -> 200;
+  выдача содержит секции с корректными header/date, отсортирована по score desc,
+  чанков из одного заголовка нет; wiki-списки ("# [[...]]") сохранены.
+
+10. ВОЗМОЖНЫЕ СЛЕДУЮЩИЕ ШАГИ
+-----------------------------
+- score_threshold/фильтры по метаданным (date, source, document_type), MMR, реранкер;
+- /health и логирование латентности; валидация k; вынос sync-поиска из event loop;
+- режим origin="now" (decay относительно текущей даты) при необходимости.

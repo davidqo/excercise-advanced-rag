@@ -5,7 +5,7 @@ from langchain_chroma import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_text_splitters import RecursiveCharacterTextSplitter
 
-from document_parser import load_documents
+from document_parser import is_meaningful_chunk, load_documents
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 CONFIG_PATH = os.path.join(SCRIPT_DIR, "config.json")
@@ -103,6 +103,15 @@ def main():
         print(f"[LOG] Извлечено документов/секций до chunking: {len(parsed_documents)}")
         chunks = text_splitter.split_documents(parsed_documents)
         print(f"[LOG] Подготовлено чанков после chunking: {len(chunks)}")
+        min_chars = int(cfg["indexer"].get("min_chunk_chars", 30))
+        meaningful_chunks = [
+            chunk for chunk in chunks if is_meaningful_chunk(chunk, min_chars)
+        ]
+        print(
+            f"[LOG] Отброшено пустых чанков (заголовок без текста или <{min_chars} значимых символов): "
+            f"{len(chunks) - len(meaningful_chunks)}, осталось: {len(meaningful_chunks)}"
+        )
+        chunks = meaningful_chunks
         if chunks:
             vector_store.add_documents(chunks)
             print(f"   [Успешно] Добавлено чанков в ChromaDB: {len(chunks)}")
