@@ -18,7 +18,8 @@ config.json, ./chroma_data и ./.cache/huggingface. Изменение .py тр�
 
 2. ДОКУМЕНТЫ И ПАРСЕР (src/rag/document_parser.py)
 --------------------------------------------------
-documents/: 50 PDF (lenta-50-articles, 1914 и 1999) + 32 XML (ruwiki-32-articles).
+documents/: 50 PDF (lenta-50-articles, 1914 и 1999) + 32 XML (ruwiki-32-articles)
+           + 4 TXT (corporative-rules, корпоративные правила).
 Парсер даёт "секции" (Document) без ограничения размера:
 - PDF   : 1 страница = 1 Document, header = первая строка, page в метаданных;
           дата: имя файла -> creationDate/modDate PDF -> mtime файла.
@@ -27,6 +28,8 @@ documents/: 50 PDF (lenta-50-articles, 1914 и 1999) + 32 XML (ruwiki-32-article
           header = название секции, дата из <timestamp>.
           ВАЖНО: markdown-детектор "# ..." для XML не используется (в MediaWiki "#" — список).
 - TXT   : секции по заголовкам markdown "# ..." и вики "== ... ==".
+          Строка "Дата: DD.MM.YYYY" в начале файла уходит в metadata["date"]
+          и вырезается из текста чанка (формат documents/corporative-rules/rule-*.txt).
 Метаданные секции: source (имя файла), path, date (ISO YYYY-MM-DD), header,
 document_type (pdf/xml/html/txt), page (для PDF).
 Фильтры содержательности:
@@ -38,11 +41,11 @@ document_type (pdf/xml/html/txt), page (для PDF).
 3. ЧАНКИНГ И ИНДЕКСАЦИЯ (src/rag/index_cli.py)
 ----------------------------------------------
 Два уровня:
-1) парсер -> 197 секций;
+1) парсер -> 201 секция;
 2) RecursiveCharacterTextSplitter(chunk_size=500, chunk_overlap=50).split_documents()
-   -> 856 чанков (границы секций не пересекаются, метаданные копируются в каждый чанк);
+   -> 860 чанков (границы секций не пересекаются, метаданные копируются в каждый чанк);
 3) фильтр is_meaningful_chunk(min_chunk_chars=30) -> отброшено 24 пустых (заголовки-огрызки,
-   шаблоны вида {{список однофамильцев}}) -> в Chroma добавлено 832 чанка.
+   шаблоны вида {{список однофамильцев}}) -> в Chroma добавлено 836 чанков.
 
 Команды:
   bash ./index_documents.sh --recreate   # удалить коллекцию и переиндексировать
@@ -52,9 +55,10 @@ document_type (pdf/xml/html/txt), page (для PDF).
 
 Текущее состояние Chroma (./chroma_data, collection "rag_collection"):
 - метрика: cosine ({'hnsw': {'space': 'cosine', ...}, metadata {'hnsw:space': 'cosine'}});
-- чанков: 832, документов-секций: 197;
-- чанков без date: 0; уникальных дат: 38; диапазон 1914-09-16 .. 2026-11-24
-  (XML — даты ревизий из дампа, PDF — даты из имён файлов 1914/1999).
+- чанков: 836, документов-секций: 201;
+- чанков без date: 0; уникальных дат: 42; диапазон 1914-09-16 .. 2026-12-14
+  (XML — даты ревизий из дампа, PDF — даты из имён файлов 1914/1999,
+   TXT — из строки "Дата:" внутри файла).
 
 4. КОНФИГ src/rag/config.json (текущий)
 ---------------------------------------
@@ -84,8 +88,8 @@ POST /search, тело {"text": str, "k": int = 3}.
    S(doc) = exp(lambda * max(0, |age_days| - offset_days)), lambda = ln(decay)/scale_days.
    age_days = origin - date(doc).
    origin: режим "collection" — max(date) по ВСЕЙ коллекции, считается один раз при
-   старте сервиса (vector_store.get(include=["metadatas"]), сейчас 2026-11-24) и
-   пишется в лог: "[LOG] origin (collection): 2026-11-24".
+   старте сервиса (vector_store.get(include=["metadatas"]), сейчас 2026-12-14) и
+   пишется в лог: "[LOG] origin (collection): 2026-12-14".
    Режим "candidates" — прежнее относительное поведение (max только по выборке).
    Если даты нет — decay_score=1.0 (затухание не применяется).
 4) Итог: score = relevance_score * decay_score; сортировка по score desc; возврат top-k.
@@ -94,7 +98,7 @@ POST /search, тело {"text": str, "k": int = 3}.
    "score": float, "relevance_score": float, "decay_score": float}.
 Бот использует поле "score"; лишние поля ему не мешают.
 
-Проверенные живые значения (scale_days=3650, origin=2026-11-24):
+Проверенные живые значения (scale_days=3650, origin=2026-12-14):
   2026-09-10 -> decay 0.9859; 1999-09-02 -> 0.1513; 1914-09-16 -> 0.0004.
 Запрос "Что известно о пиратском кодексе?" возвращает секции 026_3698360_Пиратский_кодекс.xml
 с header ("Кодекс Генри Эвери" и т.д.), без чанков-заголовков.
@@ -138,8 +142,8 @@ src/rag/index_cli.py, src/rag/search_service.py.
 ----------------
 - py_compile всех трёх модулей — OK.
 - Юнит-проверки decay: age=0 -> 1.0; age=scale_days -> decay; age=10*scale -> ~0.
-- Коллекция: 832 чанка, cosine, 0 чанков без date, 38 дат.
-- Живой сервис после пересборки: [LOG] origin (collection): 2026-11-24; POST /search -> 200;
+- Коллекция: 836 чанков, cosine, 0 чанков без date, 42 даты.
+- Живой сервис после пересборки: [LOG] origin (collection): 2026-12-14; POST /search -> 200;
   выдача содержит секции с корректными header/date, отсортирована по score desc,
   чанков из одного заголовка нет; wiki-списки ("# [[...]]") сохранены.
 
@@ -148,3 +152,15 @@ src/rag/index_cli.py, src/rag/search_service.py.
 - score_threshold/фильтры по метаданным (date, source, document_type), MMR, реранкер;
 - /health и логирование латентности; валидация k; вынос sync-поиска из event loop;
 - режим origin="now" (decay относительно текущей даты) при необходимости.
+
+11. ИЗМЕНЕНИЯ ПОСЛЕДНЕЙ СЕССИИ (поддержка TXT корпоративных правил)
+------------------------------------------------------------------
+- _normalize_date понимает формат DD.MM.YYYY (раньше — только YYYY-MM-DD / YYYY.MM.DD
+  и D:YYYYMMDD).
+- _load_text/_extract_text_date: строка "Дата: ..." извлекается в metadata["date"]
+  (приоритет даты: имя файла -> дата из текста -> mtime) и удаляется из page_content.
+- Переиндексация --recreate: 201 секция -> 860 чанков -> 836 в Chroma
+  (в т.ч. +4 документа documents/corporative-rules/rule-*.txt).
+- search-api перезапущен, origin (collection) = 2026-12-14 (дата rule-011.txt).
+- Проверено живыми запросами: "Сколько дней отпуска..." -> rule-020 (2026-12-13),
+  "обед / компенсация питания" -> rule-011 (2026-12-14).

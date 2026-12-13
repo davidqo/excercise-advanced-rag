@@ -12,7 +12,16 @@ RAG demo with three services: search API, bot API, and Chainlit web UI.
 
 ## Index Documents
 
-Put `.txt` files into `documents/`, then build the Chroma index:
+Put source documents into `documents/`, then build the Chroma index.
+
+Supported document formats:
+
+- `.txt`: plain text or markdown-like text with headings
+- `.pdf`: parsed page by page
+- `.xml`: MediaWiki-style dumps/articles
+- `.html`: split by HTML headings
+
+Documents can be placed directly in `documents/` or in nested folders inside it.
 
 ```bash
 uv venv
@@ -20,7 +29,24 @@ uv pip install -r src/rag/requirements.txt
 ./index_documents.sh
 ```
 
+To rebuild the collection from scratch:
+
+```bash
+./index_documents.sh --recreate
+```
+
 The first indexing run can download the embedding model into `.cache/huggingface`.
+After rebuilding the index with `--recreate`, restart `search-api` so it reopens the Chroma collection.
+
+## Search Ranking
+
+Search first retrieves candidates by vector similarity, then reranks them with a freshness score based on the document date. Final score is:
+
+```text
+score = relevance_score * decay_score
+```
+
+The document date is stored in Chroma metadata and can come from the file name, document metadata, or the parsed document content depending on the format. Freshness settings are configured in `src/rag/config.json`.
 
 ## Run
 
